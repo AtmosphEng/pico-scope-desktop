@@ -1,0 +1,56 @@
+﻿{
+    "milestone":  "steptest5",
+    "createdAt":  "2026-12-29T18:43:57.3513627+08:00",
+    "files":  [
+                  {
+                      "path":  "COPYING-PulseView",
+                      "sha256":  "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+                      "bytes":  35821
+                  },
+                  {
+                      "path":  "pulseview-test.exe",
+                      "sha256":  "2DB470B4C8160C620F54D216FB46A478A803F47BA1146E4AF8AE037FC5D5B8C2",
+                      "bytes":  17241795
+                  },
+                  {
+                      "path":  "pulseview.exe",
+                      "sha256":  "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+                      "bytes":  16024737
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "A04A78F10802BF101C71D424F685C93798A7E9C4FB01C370CF279BBFB00D2C94",
+                      "bytes":  3217
+                  },
+                  {
+                      "path":  "results\\test10.json",
+                      "sha256":  "42827C44BE42F866EEC1E3ECD4CAEDE867BA70DEDD986E7EA0D731B3DAA0AD10",
+                      "bytes":  4465
+                  },
+                  {
+                      "path":  "results\\test5.json",
+                      "sha256":  "4F977D14C7D56B7F2B5219DEC5D3F4311A3147DA7ACA134DD6C17FECD2BE9274",
+                      "bytes":  17689
+                  },
+                  {
+                      "path":  "results\\test6.json",
+                      "sha256":  "DD0DEC48991B49453276490A1B310B5E7C9CD5349C2EC0958E2CBFE86D74475C",
+                      "bytes":  4575
+                  },
+                  {
+                      "path":  "results\\test7.json",
+                      "sha256":  "A014F2C13F5459489260EE66E6AF4EFF07B422B423CBCEAA908200E67A234D57",
+                      "bytes":  4532
+                  },
+                  {
+                      "path":  "results\\test8.json",
+                      "sha256":  "D28D80BE3880D9589D5BCD57AFC7FCF47C5775877B4D1577D940D4C9D713F353",
+                      "bytes":  4424
+                  },
+                  {
+                      "path":  "results\\test9.json",
+                      "sha256":  "6EBA64EDB2E63602C874DA834758E5A86A54A74328326925D08C153EFC451A4A",
+                      "bytes":  4399
+                  }
+              ]
+}

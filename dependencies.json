@@ -1,0 +1,26 @@
+{
+  "libsigrok": {
+    "repository": "https://github.com/sigrokproject/libsigrok.git",
+    "commit": "0bc2487778e660f4d3116729b6f4aee2b1996bb0"
+  },
+  "libsigrokdecode": {
+    "repository": "https://github.com/sigrokproject/libsigrokdecode.git",
+    "commit": "71f451443029322d57376214c330b518efd84f88"
+  },
+  "windows": {
+    "environment": "MSYS2 UCRT64",
+    "msys2Release": "2026-12-16",
+    "msys2ArchiveSha256": "a05733f07e50a41649316ed7d850f50ecaf1750b2a1bfba3fd31f9d9dfe41024",
+    "compiler": "GCC 16.2.0-9",
+    "cmake": "4.5.2-1",
+    "ninja": "1.13.2-1",
+    "qt5Base": "5.15.19+kde+r96-4",
+    "boost": "1.93.0-2",
+    "glib": "2.90.3-2",
+    "glibmm": "2.66.10-1",
+    "libserialport": "0.1.2-1",
+    "libzip": "1.12.1-1",
+    "python": "3.14.11-1",
+    "status": "Native x64 build, runtime driver/decoder discovery and visible GUI/demo analog/logic rendering verified; 11 available upstream Windows tests passed; Pico acquisition, memory/recovery and Linux validation pending"
+  }
+}

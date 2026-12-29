@@ -1,0 +1,89 @@
+﻿{
+    "test":  "test9",
+    "step":  "step9",
+    "startedAt":  "2026-12-29T17:56:35.9079277+08:00",
+    "completedAt":  "2026-12-29T17:56:35.9714883+08:00",
+    "result":  "NO-GO",
+    "sourceCommit":  "582fc6f3176923b91bb16dcee90c5741bd8b1530",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-logic-trigger",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-logic-trigger",
+                       "result":  "NO-GO",
+                       "reason":  "step9: Capture the known digital waveform and verify basic host-side triggering with agreed settings. Hardware external triggering is not promised. Status: pending; accepted: ; evidence: ",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Known digital capture and basic host-side triggering",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

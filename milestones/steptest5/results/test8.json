@@ -1,0 +1,89 @@
+﻿{
+    "test":  "test8",
+    "step":  "step8",
+    "startedAt":  "2026-12-29T17:56:35.4715696+08:00",
+    "completedAt":  "2026-12-29T17:56:35.5590455+08:00",
+    "result":  "NO-GO",
+    "sourceCommit":  "582fc6f3176923b91bb16dcee90c5741bd8b1530",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-dual-analog-capture",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-dual-analog-capture",
+                       "result":  "NO-GO",
+                       "reason":  "step8: Capture A0/A1 simultaneously and perform basic independent-channel checks using the approved safe setup; not a bandwidth or crosstalk certification. Status: pending; accepted: ; evidence: ",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Simultaneous A0/A1 capture and basic independent-channel checks",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

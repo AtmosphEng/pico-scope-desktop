@@ -1,0 +1,102 @@
+{
+  "scopeVersion": "windows-30-minute-milestones-v2",
+  "checks": [
+    {
+      "id": "xiao-generator-upload",
+      "scope": "Windows hardware",
+      "description": "step6: Freshly identify the original XIAO SAMD21, obtain separate upload approval, and verify upload of the current D10 generator binary. Physical waveform measurement belongs to step7.",
+      "status": "pending",
+      "evidence": "No XIAO upload has occurred. Remove microSD card and other D10 connections; never assume the Pico port is the XIAO upload port.",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-first-analog-capture",
+      "scope": "Windows hardware",
+      "description": "step7: Verify safe D10 waveform levels/common ground/protected wiring and first real Pico A0 capture against agreed settings and thresholds.",
+      "status": "pending",
+      "evidence": "No signal wiring or physical acquisition has occurred. Agree exact pins, sample settings and measurable acceptance thresholds before testing.",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-dual-analog-capture",
+      "scope": "Windows hardware",
+      "description": "step8: Capture A0/A1 simultaneously and perform basic independent-channel checks using the approved safe setup; not a bandwidth or crosstalk certification.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-logic-trigger",
+      "scope": "Windows hardware",
+      "description": "step9: Capture the known digital waveform and verify basic host-side triggering with agreed settings. Hardware external triggering is not promised.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-repeat-recovery-smoke",
+      "scope": "Windows hardware",
+      "description": "step10: Perform a short repeat-capture/reconnect smoke test with recorded memory observations and an electrically safe recovery procedure; not long-term stability or bounded-memory certification.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-gui-demo",
+      "scope": "Windows GUI",
+      "description": "Verify visible PulseView startup and built-in demo analog/logic rendering without real hardware.",
+      "status": "accepted",
+      "executableSha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+      "evidence": "User accepted on 2026-12-29. PulseView 0.5.0-git-af02198 staged executable SHA256 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB. Visible startup, finite capture with displayed 1 M samples limit, A0-A4 waveforms, D0-D7 logic traces, zoom and vertical scrolling observed through Computer Use. GUI closed and generated unsaved demo data discarded with approval. Runtime log: build/logs/staged-runtime.stdout.log. Does not prove Pico acquisition, memory bounds, reconnect, protocol decoding or Debian/Eee PC usability.",
+      "acceptedAt": "2026-12-29T16:16:34+08:00"
+    },
+    {
+      "id": "windows-pico-identification",
+      "scope": "Windows hardware",
+      "description": "Verify the actual Pico identification response matches the pinned driver's SRPICO protocol version 02.",
+      "status": "accepted",
+      "evidence": "User accepted on 2026-12-29 after explicitly approved flash of pico_rel3_baseline.uf2 SHA256 D1F6BC499DF44CDB5F2F33587D5BEA4CD7186D6EAB7C15DF0E53568C569847BB. Fresh Pico port returned SRPICO,A031D21,02: protocol 02, 3 analog channels, 1 byte per analog sample, 21 digital channels. Port closed; no acquisition. Post-flash evidence: build/logs/pico-identification-postflash.json and build/logs/pico-flash.json. Earlier incompatible response retained separately in build/logs/pico-identification.json. Recheck actual USB/COM mapping before future access.",
+      "acceptedAt": "2026-12-29T16:35:53+08:00"
+    },
+    {
+      "id": "windows-pico-acquisition",
+      "scope": "Windows hardware",
+      "description": "Verify two analog channels against known safe signals and a representative logic capture.",
+      "status": "pending",
+      "evidence": "User-confirmed Raspberry Pi Pico (RP2040) flashed with explicit approval and now identifies with protocol 02. No signal wires or acquisition yet. User approved separate original XIAO SAMD21 PlatformIO/C++ generator project at D:/SBOX/WORK/aaaPROJ/projects/xiao_samd21_waveform_generator and explicitly selected output D10 (PA06). Revised 1 kHz/50 percent D10 firmware build passed incrementally in 1.93 seconds (2448 bytes RAM, 11380 bytes flash). XIAO upload, physical signal verification and safe jumper setup remain pending. Remove any microSD card before using D10, which shares SPI MOSI. Pico firmware/source is unchanged by generator work.",
+      "acceptedAt": ""
+    },
+    {
+      "id": "windows-usability-recovery",
+      "scope": "Windows hardware",
+      "description": "Verify visible GUI operation, bounded memory use and Pico disconnect/reconnect recovery.",
+      "status": "pending",
+      "evidence": "Visible GUI/demo subset accepted separately as windows-gui-demo; bounded memory and physical Pico disconnect/reconnect remain untested.",
+      "acceptedAt": ""
+    },
+    {
+      "id": "debian-i386-build",
+      "scope": "Debian software",
+      "description": "Verify native i386 build, runtime Pico driver/decoder discovery and available tests on Debian 12.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    },
+    {
+      "id": "debian-pico-acquisition",
+      "scope": "Debian hardware",
+      "description": "Verify two analog channels against known safe signals and a representative logic capture on Debian.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    },
+    {
+      "id": "eee-usability-recovery",
+      "scope": "Debian hardware",
+      "description": "Verify 1024x600 GUI usability, bounded memory, capture responsiveness and disconnect/reconnect on the Eee PC.",
+      "status": "pending",
+      "evidence": "",
+      "acceptedAt": ""
+    }
+  ]
+}

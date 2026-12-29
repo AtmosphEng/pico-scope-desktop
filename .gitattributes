@@ -1,0 +1,2 @@
+*.sh text eol=lf
+milestones/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
