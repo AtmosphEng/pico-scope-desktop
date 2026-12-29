@@ -1,0 +1,6 @@
+[submodule "firmware"]
+	path = firmware
+	url = https://github.com/AtmosphEng/sigrok-pico.git
+[submodule "pulseview"]
+	path = pulseview
+	url = https://github.com/AtmosphEng/pulseview.git
