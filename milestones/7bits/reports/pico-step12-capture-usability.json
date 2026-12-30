@@ -1,0 +1,71 @@
+{
+  "result": "GO",
+  "acceptanceStatus": "accepted",
+  "acceptedAt": "2026-12-30T14:17:47.2325754+08:00",
+  "startedAt": "2026-12-30T14:06:43+08:00",
+  "completedAt": "2026-12-30T14:18:58.6715914+08:00",
+  "elapsedSeconds": 735.6715914,
+  "processId": 11400,
+  "executableSha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+  "driverSha256": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+  "acquisitionAttempts": 0,
+  "runnerRegressionCasesPassed": 13,
+  "pendingAcceptanceGate": "NO-GO as expected",
+  "acceptedAcceptanceGate": "Fresh test12 GO; build/test-results/test12/latest.json",
+  "captures": [
+    {
+      "original": "build/captures/step11-dual-analog.sr",
+      "originalSha256": "D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237",
+      "roundtrip": "build/captures/step12-analog-roundtrip.sr",
+      "roundtripSha256": "998D4970635DC3CAFEABD0BBCA6E9FC5C1407C8517E6AA9FDED2769D5AFEECA0",
+      "savedAt": "2026-12-30T14:10:14+08:00",
+      "bytes": 1389,
+      "samplerateHz": 100000,
+      "sampleCountPerChannel": 10000,
+      "payloadBytes": { "analog-1-1-1": 40000, "analog-1-2-1": 40000 },
+      "channelsRendered": ["A0", "A1"],
+      "crcPassed": true,
+      "allDecompressedMembersEqual": true,
+      "reloadRendered": true
+    },
+    {
+      "original": "build/captures/step11-d2-200khz.sr",
+      "originalSha256": "94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D",
+      "roundtrip": "build/captures/step12-logic-roundtrip.sr",
+      "roundtripSha256": "7ACCF3EE48CFEFA463116767B074FF962BE0D3C47C3F69A6B462776FF6535E3A",
+      "savedAt": "2026-12-30T14:12:07+08:00",
+      "bytes": 697,
+      "samplerateHz": 200000,
+      "sampleCount": 20000,
+      "unitsizeBytes": 3,
+      "payloadBytes": { "logic-1-1": 60000 },
+      "channelsRendered": ["D2"],
+      "crcPassed": true,
+      "allDecompressedMembersEqual": true,
+      "reloadRendered": true
+    }
+  ],
+  "uiObservations": {
+    "zoomIn": "Three Zoom In actions changed full100ms/5ms labeled ticks to approximately36-64ms/2ms ticks; both analog and logic traces rendered.",
+    "horizontalScroll": "Digital scrollbar thumb drag shifted labeled ticks from36-64ms to50-78ms; native horizontal scrollbar value4659 observed.",
+    "zoomOut": "One digital Zoom Out expanded labeled ticks from50-78ms to44-86ms.",
+    "zoomToFit": "Restored full100ms capture with5ms labeled ticks after zoom/scroll.",
+    "verticalScroll": "Analog scrollbar value-647 changed to-300; traces moved from approximately y470-567 to y284-383.",
+    "configurationSwitching": "Open changed from analog A0/A1 to digital D2 and back to saved analog A0/A1; titles and rendered channels matched. Final open file step12-analog-roundtrip.sr.",
+    "hardwareControls": "Loaded-file toolbar shows Reload and filename rather than acquisition sample rate/count controls."
+  },
+  "originalRestoration": {
+    "issue": "An early Save-control action re-saved step11-dual-analog.sr at14:08:04. Its SHA256 became F168FFDD9D055FB695B324442771FAC59F07ABBBF42C94772A93F3A5908920D3.",
+    "verifiedDifference": "Only eight local/central ZIP timestamp fields differed from the exact accepted archive.",
+    "restoration": "In-memory replacement of those timestamp fields with14:01:52 reproduced exact accepted SHA256 before writing; final hash reverified. No samples, metadata or compressed payload bytes changed.",
+    "originalCapturesPreserved": true
+  },
+  "limits": [
+    "Save As split-menu access not verified; existing-path Save tested on guarded copies.",
+    "ZIP hashes may differ after Save because envelope timestamps change; all decompressed members were compared.",
+    "PulseView Save writes .pvs sidecars; their setup-restoration behavior was not tested.",
+    "File configuration switching, not live hardware configuration switching.",
+    "No UART decoding, new acquisition, firmware change, upload, build, USB cycle, commit or push; step13 not started.",
+    "No timing/voltage calibration, bandwidth, long-term reliability or leak certification."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "result": "GO",
+  "acceptedAt": "2026-12-30T12:54:06.4363481+08:00",
+  "measuredAt": "2026-12-30T12:52:31.705070+08:00",
+  "captures": [
+    {
+      "capture": "build\\captures\\step10-corrected-repeat1.sr",
+      "sha256": "8A4CCC6983903594E38A4D55EA82600A46AA6494D29ADF8943C156329807670F",
+      "sampleCount": 10000,
+      "completeCycles": 99,
+      "frequencyHz": 1001.5174506828529,
+      "dutyPercent": 50.005101520253035,
+      "firstSample": 0,
+      "firstTransitionSample": 50,
+      "result": "GO"
+    },
+    {
+      "capture": "build\\captures\\step10-corrected-repeat2.sr",
+      "sha256": "72AB04BBD4DBA67F9180F74B444B062C02288313AAF6D0A072A389841B5A3A12",
+      "sampleCount": 10000,
+      "completeCycles": 99,
+      "frequencyHz": 1001.4161440420797,
+      "dutyPercent": 50.0,
+      "firstSample": 0,
+      "firstTransitionSample": 50,
+      "result": "GO"
+    },
+    {
+      "capture": "build\\captures\\step10-corrected-repeat3.sr",
+      "sha256": "80C8CC938E96533924238EDB278525427BA98DE354A59D94D495DE37EA0C6386",
+      "sampleCount": 10000,
+      "completeCycles": 99,
+      "frequencyHz": 1001.4161440420797,
+      "dutyPercent": 50.0,
+      "firstSample": 0,
+      "firstTransitionSample": 50,
+      "result": "GO"
+    },
+    {
+      "capture": "build\\captures\\step10-corrected-recovery.sr",
+      "sha256": "F3FC239ED50DD66CC63D3D902D41C7464E19F37B6CB129F41ED6F9F40808DDDC",
+      "sampleCount": 10000,
+      "completeCycles": 99,
+      "frequencyHz": 1000.8087343307724,
+      "dutyPercent": 50.01020304050607,
+      "firstSample": 0,
+      "firstTransitionSample": 50,
+      "cycleFrequencyMinHz": 1000.0,
+      "cycleFrequencyMaxHz": 1010.10101010101,
+      "dutyMinPercent": 49.494949494949495,
+      "dutyMaxPercent": 50.505050505050505,
+      "result": "GO"
+    }
+  ],
+  "memoryObservations": [
+    {
+      "measuredAt": "2026-12-30T12:45:50.7802391+08:00",
+      "phase": "before-corrected-repeats",
+      "processId": 3692,
+      "workingSetBytes": 112082944,
+      "privateBytes": 101269504,
+      "handleCount": 420,
+      "threadCount": 5
+    },
+    {
+      "measuredAt": "2026-12-30T12:46:47.9900082+08:00",
+      "phase": "after-corrected-repeat1",
+      "processId": 3692,
+      "workingSetBytes": 155672576,
+      "privateBytes": 113516544,
+      "handleCount": 787,
+      "threadCount": 18
+    },
+    {
+      "measuredAt": "2026-12-30T12:47:09.5718292+08:00",
+      "phase": "after-corrected-repeat2",
+      "processId": 3692,
+      "workingSetBytes": 156164096,
+      "privateBytes": 113348608,
+      "handleCount": 774,
+      "threadCount": 13
+    },
+    {
+      "measuredAt": "2026-12-30T12:47:57.1538207+08:00",
+      "phase": "after-corrected-repeat3",
+      "processId": 3692,
+      "workingSetBytes": 157310976,
+      "privateBytes": 114900992,
+      "handleCount": 750,
+      "threadCount": 7
+    },
+    {
+      "measuredAt": "2026-12-30T12:48:59.8368353+08:00",
+      "phase": "corrected-disconnected",
+      "processId": 3692,
+      "workingSetBytes": 157347840,
+      "privateBytes": 114900992,
+      "handleCount": 749,
+      "threadCount": 7,
+      "bothDevicesAbsent": true
+    },
+    {
+      "measuredAt": "2026-12-30T12:50:44.8634174+08:00",
+      "phase": "corrected-reconnected",
+      "processId": 3692,
+      "workingSetBytes": 157577216,
+      "privateBytes": 114946048,
+      "handleCount": 743,
+      "threadCount": 7,
+      "picoPort": "COM66",
+      "xiaoPort": "COM25"
+    },
+    {
+      "measuredAt": "2026-12-30T12:52:31.4904155+08:00",
+      "phase": "after-corrected-recovery",
+      "processId": 3692,
+      "workingSetBytes": 164220928,
+      "privateBytes": 121704448,
+      "handleCount": 783,
+      "threadCount": 9
+    }
+  ],
+  "repeatPrivateGrowthBytes": 13631488,
+  "recoveryPrivateGrowthBytes": 20434944,
+  "runtime": {
+    "stagedAt": "2026-12-30T12:37:09.2068270+08:00",
+    "library": "libsigrok-4.dll",
+    "previousSha256": "599C64131E18B17353F60F764DEA7CDE990443C17E6F31FFF04A19D2A404F03A",
+    "correctedSha256": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+    "executableSha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+    "sourceRevision": "0bc2487778e660f4d3116729b6f4aee2b1996bb0",
+    "managedFix": "scripts\\apply-libsigrok-fixes.py",
+    "targetedTests": 4,
+    "hardwareRecoveryVerified": false,
+    "applicationExecutableRebuilt": false
+  },
+  "recovery": "Safe XIAO-first/Pico-second disconnect confirmed with passive USB absence; Pico-first/XIAO-second physical reconnection verified COM66/COM25. Same PID3692 survived. Existing Raspberry Pi PICO menu entry reselected using coordinate click, closing/reopening connection; no scan or restart during USB cycle. D2 falling trigger reapplied after session recreation; 10k/100kHz retained, pretrigger reopened verified0. One recovery capture completed and saved.",
+  "limits": "Short three-repeat and one recovery smoke only; not soak, leak/bounded-memory, no-signal timeout or calibrated timing certification. Previous-day freeze required user to close app and reload VS Code before today testing; no restart within this measured USB recovery cycle. Pico firmware unchanged."
+}

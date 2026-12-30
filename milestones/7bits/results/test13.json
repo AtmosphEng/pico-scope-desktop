@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test13",
+    "step":  "step13",
+    "startedAt":  "2026-12-30T15:21:24.3067614+08:00",
+    "completedAt":  "2026-12-30T15:21:24.3857809+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-bounded-repeat-exercise",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-bounded-repeat-exercise",
+                       "result":  "GO",
+                       "reason":  "step13: Verify sixteen scheduled D2 acquisitions across fifteen minutes, exact saved samples/trigger alignment and bounded-duration process-memory observations; not leak or long-term certification. Status: accepted; accepted: 2026-12-30T06:50:29.424Z; evidence: User accepted step13 GO on 2026-12-30. Sixteen separately approved corrected D2-only captures,200000Hz,20000three-byte samples each,falling edge,0percent pretrigger,scheduled across900seconds in same PulseView process11400. Actual first-to-last acquisition starts903.101seconds; final Save907.489seconds after first acquisition start. Every archive CRC, exact metadata/sample shape and all99complete cycles per capture passed950-1050Hz45-55percent; initialLOW and first transition99-100samples. Mean frequencies1000.758150-1001.011122Hz, duties49.982234-50.043044percent. Captures build/captures/step13-corrected-repeat01.sr through16.sr; hashes/full results build/logs/pico-step13-bounded-repeat-exercise.json.312nonuniform memory observations all responsive; private180461568to190812160bytes,+10350592bytes; handles815to835,threads6to7. Bounded-duration observations only, not leak or maximum-memory certification. Initial failed capture build/captures/step13-repeat01.sr retained: pretrigger still10percent, initialHIGH firsttransition62. Stopped, used ten spin-down clicks and independently reopened0percent, then obtained separate restart approval.17total acquisition attempts,16corrected passes. Exact step11/12 original hashes verified intact. Corrected runtime EXE SHA2568BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB,driver856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447.13runner regressions passed; pending test13 correctly NO-GO. No UART, firmware changes, uploads, build, USB cycle, commit or push. Step14 not started.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Bounded 15-minute repeat-acquisition exercise and process-memory observations",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

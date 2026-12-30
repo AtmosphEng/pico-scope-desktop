@@ -1,0 +1,52 @@
+{
+  "result": "GO",
+  "measuredAt": "2026-12-29T21:37:20.140869+08:00",
+  "captures": [
+    {
+      "result": "GO",
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step9-d2-rising.sr",
+      "captureBytes": 575,
+      "captureSha256": "72E5A3E51B590703E360A67FEBA430B9046A69499B787D1044C6FCC16E103FA7",
+      "trigger": "rising",
+      "pretriggerPercent": 0,
+      "channel": "D2",
+      "sampleCount": 10000,
+      "samplerateHz": 100000,
+      "unitsizeBytes": 3,
+      "firstSample": 1,
+      "firstTransitionSample": 50,
+      "completeCycles": 99,
+      "frequencyHz": 1000.6064281382656,
+      "cycleFrequencyMinHz": 1000.0,
+      "cycleFrequencyMaxHz": 1010.10101010101,
+      "dutyPercent": 49.9594939291909,
+      "dutyMinPercent": 49.0,
+      "dutyMaxPercent": 50.505050505050505
+    },
+    {
+      "result": "GO",
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step9-d2-falling.sr",
+      "captureBytes": 569,
+      "captureSha256": "5047067F0B50F681D21474609A7DCF75C2FC60A7122C9A2A305234B8EF136EC3",
+      "trigger": "falling",
+      "pretriggerPercent": 0,
+      "channel": "D2",
+      "sampleCount": 10000,
+      "samplerateHz": 100000,
+      "unitsizeBytes": 3,
+      "firstSample": 0,
+      "firstTransitionSample": 50,
+      "completeCycles": 99,
+      "frequencyHz": 1000.3031221582298,
+      "cycleFrequencyMinHz": 1000.0,
+      "cycleFrequencyMaxHz": 1010.10101010101,
+      "dutyPercent": 49.994898479746965,
+      "dutyMinPercent": 49.494949494949495,
+      "dutyMaxPercent": 50.505050505050505
+    }
+  ],
+  "acquisitionAttempts": 2,
+  "triggerEvidence": "UI confirmed D2 Trigger on rising edge for first capture and Trigger on falling edge for second; pretrigger ratio reopened and verified 0. Both finite captures returned to Run without waiting beyond 10 seconds. Saved samples start high/low respectively with a 45-55-sample initial half-period. Pinned driver implements soft_trigger_logic_check in the host.",
+  "method": "CRC and exact native metadata/sample counts verified. Decode each three-byte little-endian logic sample, D2 in bit0. Initial level and first transition verify selected-edge start; complete rising-to-rising cycles require exactly one falling edge and 950-1050 Hz/45-55 percent duty.",
+  "limits": "Basic host-software trigger/polarity smoke test, not repeated trigger-jitter, pretrigger-depth or no-signal timeout certification. No external hardware trigger claim; timing uses nominal uncalibrated sample rate."
+}

@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test8",
+    "step":  "step8",
+    "startedAt":  "2026-12-30T15:21:22.0857739+08:00",
+    "completedAt":  "2026-12-30T15:21:22.1694109+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-dual-analog-capture",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-dual-analog-capture",
+                       "result":  "GO",
+                       "reason":  "step8: Capture A0/A1 simultaneously and perform basic independent-channel checks using the approved safe setup; not a bandwidth or crosstalk certification. Status: accepted; accepted: 2026-12-29T13:27:19.910Z; evidence: User accepted step8 GO on 2026-12-29. Two separately approved finite concurrent A0/A1 captures at 100000 Hz per channel, 10000 samples per channel, no trigger; A2 and D2-D22 disabled. Fresh passive USB mapping identified Pico COM66 and original XIAO COM25; staged executable retained accepted SHA256 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB. User confirmed unpowered wiring and Pico-before-XIAO power-up for each setup. First: XIAO D10 to GP26/A0, GP27/A1 to GND, common GND, microSD removed, no competing drivers. A0 measured 1000.303122 Hz/50.005102 percent duty; all 10000 grounded A1 samples were 0 V, below 0.2 V. Second: user removed A1 ground jumper before connecting GP27/A1 to D10 alongside GP26/A0. A0 measured 1000.404204 Hz/49.989797 percent duty and A1 1000.303122 Hz/50.005102 percent duty. All 99 complete cycles of each waveform passed 950-1050 Hz and 45-55 percent duty. A1 changed from grounded to waveform while A0 remained valid, establishing basic channel distinction/response. Both native ZIP captures passed CRC, exact A0/A1 metadata and 10000 float32 samples per channel: build/captures/step8-a0-wave-a1-ground.sr (1091 bytes, SHA256 6DC1B4B58047520D05AE3E1B102E2B5F920979D19591E1576B6900D42C325FA9) and build/captures/step8-both-wave.sr (1902 bytes, SHA256 69D02549772DC2D8FCCCD2316291DBE277249E42F0880B61F748FB0261C9ACE2). Detailed method/measurements: build/logs/pico-step8-dual-measurement.json. PulseView retained its save directory after Run reset the name to Session 1; Save automatically wrote that extensionless file, copied and verified under unique .sr names before proceeding. Concurrent acquisition uses a multiplexed ADC, not simultaneous sampling. ADC volts and sample timebase uncalibrated; not bandwidth, phase/skew, isolation or crosstalk certification. Exactly two acquisitions; no firmware changes, uploads, builds, commits or pushes. Final approved wiring: both GP26/A0 and GP27/A1 on XIAO D10, common GND.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Simultaneous A0/A1 capture and basic independent-channel checks",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

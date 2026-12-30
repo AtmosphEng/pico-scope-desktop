@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test11",
+    "step":  "step11",
+    "startedAt":  "2026-12-30T15:21:23.4190891+08:00",
+    "completedAt":  "2026-12-30T15:21:23.5009411+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-acquisition-regression",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-acquisition-regression",
+                       "result":  "GO",
+                       "reason":  "step11: Verify corrected-driver A0/A1 and D2 acquisition at agreed rates/counts with exact saved metadata, sample counts and waveform measurements; not bandwidth or calibration certification. Status: accepted; accepted: 2026-12-30T14:05:34.0450087+08:00; evidence: User accepted step11 GO on 2026-12-30. Exactly two approved captures with unchanged safe XIAO D10 to GP26/A0, GP27/A1 and GP2/D2, common GND, microSD removed and no competing drivers. Fresh passive USB identification PicoCOM66/XIAOCOM25. Corrected runtime constrained startup --clean --dont-scan --driver raspberrypi-pico:conn=COM66. PulseView EXE SHA256 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB, corrected libsigrok-4.dll SHA256 856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447. First A0/A1-only, 100000 Hz/channel, 10000 float32 samples/channel, no trigger; both mean frequency1001.112347 Hz, duties A0 49.964289 percent and A1 50.025508 percent. Saved build/captures/step11-dual-analog.sr,1389bytes,SHA256 D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237. Second D2-only,200000 Hz,20000 three-byte logic samples, falling trigger, Pre-trigger capture ratio reopened verified0. Mean1001.162967 Hz/50.007614 percent, first sampleLOW, first transition100. Saved build/captures/step11-d2-200khz.sr,697bytes,SHA256 94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D. Both100ms captures completed and returned to Run; ZIP CRC, exact enabled-channel/rate metadata and sample shapes verified. All99 complete cycles in each of three waveforms met950-1050Hz45-55percent duty. Detailed method/results build/logs/pico-step11-acquisition-regression.json. ADC multiplexed, not simultaneous sampling; volts and nominal timebase uncalibrated, not bandwidth/skew/crosstalk, decoding, long-term reliability or bounded-memory certification. No firmware changes, upload, build, USB cycle, rewiring, commits or pushes. Step12 not started.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Corrected-driver dual-analog and logic acquisition-setting regression",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

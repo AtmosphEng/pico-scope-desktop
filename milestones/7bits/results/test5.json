@@ -1,0 +1,314 @@
+﻿{
+    "test":  "test5",
+    "step":  "step5",
+    "startedAt":  "2026-12-30T15:19:15.7881793+08:00",
+    "completedAt":  "2026-12-30T15:19:24.7775601+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Native Windows x64 executable",
+                       "result":  "GO",
+                       "reason":  "SHA256: 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "firmware source pin",
+                       "result":  "GO",
+                       "reason":  "Expected 9b7d1442be236d38c87959eb1475ce17a6e2cdd9; observed 9b7d1442be236d38c87959eb1475ce17a6e2cdd9",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "firmware unchanged tracked source",
+                       "result":  "GO",
+                       "reason":  "A source change requires revalidation before accepting the existing binaries.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "pulseview source pin",
+                       "result":  "GO",
+                       "reason":  "Expected af02198741b4e57c9f9b796bd5e6c0f2ae9f2f2b; observed af02198741b4e57c9f9b796bd5e6c0f2ae9f2f2b",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "pulseview unchanged tracked source",
+                       "result":  "GO",
+                       "reason":  "A source change requires revalidation before accepting the existing binaries.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "libsigrok source pin",
+                       "result":  "GO",
+                       "reason":  "Expected 0bc2487778e660f4d3116729b6f4aee2b1996bb0; observed 0bc2487778e660f4d3116729b6f4aee2b1996bb0",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "libsigrok managed source correction",
+                       "result":  "GO",
+                       "reason":  "Verified existing desktop Pico ACK serial-error fix",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "libsigrokdecode source pin",
+                       "result":  "GO",
+                       "reason":  "Expected 71f451443029322d57376214c330b518efd84f88; observed 71f451443029322d57376214c330b518efd84f88",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "libsigrokdecode unchanged tracked source",
+                       "result":  "GO",
+                       "reason":  "A source change requires revalidation before accepting the existing binaries.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "runtime",
+                       "result":  "GO",
+                       "reason":  "Exit 0; logs: D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\runtime.stdout.txt, D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\runtime.stderr.txt",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Runtime capability: raspberrypi-pico",
+                       "result":  "GO",
+                       "reason":  "Capability discovery only; not a capture/decoding test.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Runtime capability: i2c",
+                       "result":  "GO",
+                       "reason":  "Capability discovery only; not a capture/decoding test.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Runtime capability: spi",
+                       "result":  "GO",
+                       "reason":  "Capability discovery only; not a capture/decoding test.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Runtime matches pinned frontend",
+                       "result":  "GO",
+                       "reason":  "Expected frontend revision af02198",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Staged runtime matches built executable",
+                       "result":  "GO",
+                       "reason":  "Staged SHA256: 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB; built SHA256: 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "staged-runtime",
+                       "result":  "GO",
+                       "reason":  "Exit 0; logs: D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\staged-runtime.stdout.txt, D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\staged-runtime.stderr.txt",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Staged runtime capability: raspberrypi-pico",
+                       "result":  "GO",
+                       "reason":  "Runtime test without UCRT64 bin on PATH; not a standalone-distribution certification.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Staged runtime capability: i2c",
+                       "result":  "GO",
+                       "reason":  "Runtime test without UCRT64 bin on PATH; not a standalone-distribution certification.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Staged runtime capability: spi",
+                       "result":  "GO",
+                       "reason":  "Runtime test without UCRT64 bin on PATH; not a standalone-distribution certification.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "upstream-tests",
+                       "result":  "GO",
+                       "reason":  "Exit 0; logs: D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\upstream-tests.stdout.txt, D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\test-results\\test5\\20261230-151915-788\\upstream-tests.stderr.txt",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Upstream test cases passed",
+                       "result":  "GO",
+                       "reason":  "11 test cases out of 11 passed. Available Windows suite only, not hardware acquisition tests.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Upstream assertions passed",
+                       "result":  "GO",
+                       "reason":  "31457521 assertions out of 31457521 passed. Available Windows suite only, not hardware acquisition tests.",
+                       "scope":  "Windows software"
+                   },
+                   {
+                       "name":  "Generator build evidence exists",
+                       "result":  "GO",
+                       "reason":  "D:\\SBOX\\WORK\\aaaPROJ\\projects\\xiao_samd21_waveform_generator\\build\\latest-build.json",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator successful dated build",
+                       "result":  "GO",
+                       "reason":  "Result: GO; completed: 2026-12-29T17:54:16.0253549+08:00",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator target",
+                       "result":  "GO",
+                       "reason":  "Environment: xiao_samd21; board: seeed_xiao",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator file inventory",
+                       "result":  "GO",
+                       "reason":  "Every current input and both build artifacts must have exactly one hash record.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator current file: platformio.ini",
+                       "result":  "GO",
+                       "reason":  "Missing, duplicated or changed files invalidate the recorded build.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator current file: scripts\\build.ps1",
+                       "result":  "GO",
+                       "reason":  "Missing, duplicated or changed files invalidate the recorded build.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator current file: src\\main.cpp",
+                       "result":  "GO",
+                       "reason":  "Missing, duplicated or changed files invalidate the recorded build.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator current file: .pio\\build\\xiao_samd21\\firmware.bin",
+                       "result":  "GO",
+                       "reason":  "Missing, duplicated or changed files invalidate the recorded build.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Generator current file: .pio\\build\\xiao_samd21\\firmware.elf",
+                       "result":  "GO",
+                       "reason":  "Missing, duplicated or changed files invalidate the recorded build.",
+                       "scope":  "Generator software"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-gui-demo",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-gui-demo",
+                       "result":  "GO",
+                       "reason":  "Verify visible PulseView startup and built-in demo analog/logic rendering without real hardware. Status: accepted; accepted: 2026-12-29T16:16:34+08:00; evidence: User accepted on 2026-12-29. PulseView 0.5.0-git-af02198 staged executable SHA256 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB. Visible startup, finite capture with displayed 1 M samples limit, A0-A4 waveforms, D0-D7 logic traces, zoom and vertical scrolling observed through Computer Use. GUI closed and generated unsaved demo data discarded with approval. Runtime log: build/logs/staged-runtime.stdout.log. Does not prove Pico acquisition, memory bounds, reconnect, protocol decoding or Debian/Eee PC usability.; accepted executable SHA256: 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB; staged: 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+                       "scope":  "Windows GUI"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-pico-identification",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-pico-identification",
+                       "result":  "GO",
+                       "reason":  "Verify the actual Pico identification response matches the pinned driver\u0027s SRPICO protocol version 02. Status: accepted; accepted: 2026-12-29T16:35:53+08:00; evidence: User accepted on 2026-12-29 after explicitly approved flash of pico_rel3_baseline.uf2 SHA256 D1F6BC499DF44CDB5F2F33587D5BEA4CD7186D6EAB7C15DF0E53568C569847BB. Fresh Pico port returned SRPICO,A031D21,02: protocol 02, 3 analog channels, 1 byte per analog sample, 21 digital channels. Port closed; no acquisition. Post-flash evidence: build/logs/pico-identification-postflash.json and build/logs/pico-flash.json. Earlier incompatible response retained separately in build/logs/pico-identification.json. Recheck actual USB/COM mapping before future access.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "windowsSoftwareResult":  "GO",
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Windows foundation: software/runtime, GUI/demo, Pico identification and D10 generator build",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware.",
+    "outOfScope":  [
+                       "XIAO upload",
+                       "Physical acquisition",
+                       "Recovery/memory testing",
+                       "Debian/Eee PC validation"
+                   ]
+}

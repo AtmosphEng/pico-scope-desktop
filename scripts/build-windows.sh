@@ -26,6 +26,7 @@ python - <<'PY'
 import json
 import pathlib
 import subprocess
+import runpy
 
 manifest = json.loads(pathlib.Path("dependencies.json").read_text())
 for name in ("libsigrok", "libsigrokdecode"):
@@ -40,8 +41,11 @@ for name in ("libsigrok", "libsigrokdecode"):
         ["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
     if actual != dependency["commit"]:
         raise SystemExit(f"{name}: source revision differs from dependencies.json")
-    subprocess.run(["git", "-c", "core.autocrlf=true", "-C", str(path),
-                    "diff", "--quiet", "HEAD"], check=True)
+    if name == "libsigrok":
+        runpy.run_path("scripts/apply-libsigrok-fixes.py")["apply_fixes"](path)
+    else:
+        subprocess.run(["git", "-c", "core.autocrlf=true", "-C", str(path),
+                        "diff", "--quiet", "HEAD"], check=True)
 PY
 
 stage=${1:-all}

@@ -1,0 +1,91 @@
+{
+  "result": "GO",
+  "measuredAt": "2026-12-29T21:26:43.040290+08:00",
+  "captures": [
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step8-a0-wave-a1-ground.sr",
+      "captureSha256": "6DC1B4B58047520D05AE3E1B102E2B5F920979D19591E1576B6900D42C325FA9",
+      "captureBytes": 1091,
+      "samplerateHzPerChannel": 100000,
+      "durationMs": 100,
+      "channels": {
+        "A0": {
+          "sampleCount": 10000,
+          "minVolts": 0.025699999183416367,
+          "meanVolts": 1.6586033706683665,
+          "maxVolts": 3.263899803161621,
+          "result": "GO",
+          "completeCycles": 99,
+          "frequencyHz": 1000.3031221582298,
+          "cycleFrequencyMinHz": 1000.0,
+          "cycleFrequencyMaxHz": 1010.10101010101,
+          "dutyPercent": 50.005101520253035,
+          "dutyMinPercent": 49.494949494949495,
+          "dutyMaxPercent": 50.505050505050505,
+          "lowPercentileVolts": 0.05139999836683273,
+          "highPercentileVolts": 3.263899803161621,
+          "thresholdVolts": 1.657649900764227
+        },
+        "A1": {
+          "sampleCount": 10000,
+          "minVolts": 0.0,
+          "meanVolts": 0.0,
+          "maxVolts": 0.0,
+          "result": "GO",
+          "expected": "Grounded input below 0.2 V"
+        }
+      },
+      "result": "GO"
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step8-both-wave.sr",
+      "captureSha256": "69D02549772DC2D8FCCCD2316291DBE277249E42F0880B61F748FB0261C9ACE2",
+      "captureBytes": 1902,
+      "samplerateHzPerChannel": 100000,
+      "durationMs": 100,
+      "channels": {
+        "A0": {
+          "sampleCount": 10000,
+          "minVolts": 0.05139999836683273,
+          "meanVolts": 1.6575548107415439,
+          "maxVolts": 3.263899803161621,
+          "result": "GO",
+          "completeCycles": 99,
+          "frequencyHz": 1000.4042037186742,
+          "cycleFrequencyMinHz": 1000.0,
+          "cycleFrequencyMaxHz": 1010.10101010101,
+          "dutyPercent": 49.98979695949393,
+          "dutyMinPercent": 49.494949494949495,
+          "dutyMaxPercent": 50.505050505050505,
+          "lowPercentileVolts": 0.05139999836683273,
+          "highPercentileVolts": 3.263899803161621,
+          "thresholdVolts": 1.657649900764227
+        },
+        "A1": {
+          "sampleCount": 10000,
+          "minVolts": 0.0,
+          "meanVolts": 1.657626770726219,
+          "maxVolts": 3.263899803161621,
+          "result": "GO",
+          "completeCycles": 99,
+          "frequencyHz": 1000.3031221582298,
+          "cycleFrequencyMinHz": 1000.0,
+          "cycleFrequencyMaxHz": 1010.10101010101,
+          "dutyPercent": 50.005101520253035,
+          "dutyMinPercent": 49.494949494949495,
+          "dutyMaxPercent": 50.505050505050505,
+          "lowPercentileVolts": 0.05139999836683273,
+          "highPercentileVolts": 3.263899803161621,
+          "thresholdVolts": 1.657649900764227
+        }
+      },
+      "result": "GO"
+    }
+  ],
+  "independentChannelCheck": "A0 waveform remains valid in both captures; A1 changes from grounded input to a valid waveform after only its input wiring changes.",
+  "a1ResponseChanged": true,
+  "acquisitionAttempts": 2,
+  "method": "CRC/metadata and exact sample counts checked. Native Windows little-endian float32 samples. Waveform threshold is midpoint of 10th/90th percentile levels. Each rising-to-rising complete cycle must contain exactly one falling edge and pass 950-1050 Hz and 45-55 percent duty. Frequency uses nominal per-channel sample rate divided by mean period. Grounded A1 requires every sample below 0.2 V.",
+  "limits": "Concurrent acquisition of A0/A1 uses the Pico multiplexed ADC, not simultaneous sampling. ADC volts and sample timebase are uncalibrated. Basic channel distinction/response only, not bandwidth, phase/skew, isolation or crosstalk certification.",
+  "saving": "PulseView retained save_path after Run reset the session name; Save automatically wrote build/captures/Session 1 without a dialog. Each dataset was copied to its unique .sr destination and verified before the next capture. Step7 capture unchanged."
+}

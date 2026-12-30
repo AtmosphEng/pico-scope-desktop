@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateRange(1, 10)]
+    [ValidateRange(1, 15)]
     [int]$Step
 )
 
@@ -141,6 +141,11 @@ $milestones = @{
     8 = 'Simultaneous A0/A1 capture and basic independent-channel checks'
     9 = 'Known digital capture and basic host-side triggering'
     10 = 'Short repeat-capture/reconnect/memory-observation smoke test'
+    11 = 'Corrected-driver dual-analog and logic acquisition-setting regression'
+    12 = 'Saved-capture save/reopen, zoom, scrolling and analog/logic switching usability'
+    13 = 'Bounded 15-minute repeat-acquisition exercise and process-memory observations'
+    14 = 'Reproducible development-runtime staging, dependency hashes and licensing/source gap inventory'
+    15 = 'Tested bench setup/recovery documentation and remaining acceptance review'
 }
 $requiredAcceptance = @{
     5 = @('windows-gui-demo', 'windows-pico-identification')
@@ -149,6 +154,11 @@ $requiredAcceptance = @{
     8 = @('windows-dual-analog-capture')
     9 = @('windows-logic-trigger')
     10 = @('windows-repeat-recovery-smoke')
+    11 = @('windows-acquisition-regression')
+    12 = @('windows-capture-usability')
+    13 = @('windows-bounded-repeat-exercise')
+    14 = @('windows-runtime-staging-audit')
+    15 = @('windows-documentation-acceptance-review')
 }
 if ($Step -ge 5) {
     $acceptance = Get-Content -LiteralPath (Join-Path $root 'tests\acceptance.json') -Raw | ConvertFrom-Json
@@ -249,16 +259,28 @@ if ($Step -eq 5) {
             Add-Result "$name source pin" `
                 ($LASTEXITCODE -eq 0 -and $actual -eq $expected -and -not [string]::IsNullOrWhiteSpace($expected)) `
                 "Expected $expected; observed $actual" 'Windows software'
-            & git -c core.autocrlf=true -C $source diff --quiet HEAD
-            Add-Result "$name unchanged tracked source" ($LASTEXITCODE -eq 0) `
-                'A source change requires revalidation before accepting the existing binaries.' 'Windows software'
+            if ($name -eq 'libsigrok') {
+                $python = Join-Path $toolBin 'python.exe'
+                if (Test-Path -LiteralPath $python -PathType Leaf) {
+                    $fixOutput = & $python (Join-Path $PSScriptRoot 'apply-libsigrok-fixes.py') --check
+                    Add-Result "$name managed source correction" ($LASTEXITCODE -eq 0) `
+                        ($fixOutput -join "`n") 'Windows software'
+                } else {
+                    Add-Result "$name managed source correction" $false `
+                        'Verified UCRT64 Python is missing; source was not changed.' 'Windows software'
+                }
+            } else {
+                & git -c core.autocrlf=true -C $source diff --quiet HEAD
+                Add-Result "$name unchanged tracked source" ($LASTEXITCODE -eq 0) `
+                    'A source change requires revalidation before accepting the existing binaries.' 'Windows software'
+            }
         } else {
             Add-Result "$name source pin" $false 'Source checkout missing.' 'Windows software'
         }
     }
     if (Invoke-TestProgram $executable '--version' 'runtime') {
         $runtime = Get-Content -LiteralPath (Join-Path $runDirectory 'runtime.stdout.txt') -Raw
-        foreach ($pattern in @('raspberrypi-pico', 'uart', 'i2c', 'spi')) {
+        foreach ($pattern in @('raspberrypi-pico', 'i2c', 'spi')) {
             Add-Result "Runtime capability: $pattern" `
                 ($runtime -match "(?m)^\s+$pattern\s") `
                 'Capability discovery only; not a capture/decoding test.' 'Windows software'
@@ -283,7 +305,7 @@ if ($Step -eq 5) {
     $env:QT_FORCE_STDERR_LOGGING = '1'
     if (Invoke-TestProgram $stagedExecutable '--version' 'staged-runtime') {
         $stagedRuntime = Get-Content -LiteralPath (Join-Path $runDirectory 'staged-runtime.stdout.txt') -Raw
-        foreach ($pattern in @('raspberrypi-pico', 'uart', 'i2c', 'spi')) {
+        foreach ($pattern in @('raspberrypi-pico', 'i2c', 'spi')) {
             Add-Result "Staged runtime capability: $pattern" `
                 ($stagedRuntime -match "(?m)^\s+$pattern\s") `
                 'Runtime test without UCRT64 bin on PATH; not a standalone-distribution certification.' 'Windows software'

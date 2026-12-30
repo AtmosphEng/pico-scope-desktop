@@ -1,0 +1,23 @@
+diff --git a/src/hardware/raspberrypi-pico/protocol.c b/src/hardware/raspberrypi-pico/protocol.c
+index d3132d8a..e692eefd 100644
+--- a/src/hardware/raspberrypi-pico/protocol.c
++++ b/src/hardware/raspberrypi-pico/protocol.c
+@@ -101,10 +101,16 @@ SR_PRIV int send_serial_w_ack(struct sr_serial_dev_inst *serial, char *str)
+ 
+ 	/* In case we have left over transfer from the device, drain them.
+ 	 * These should not exist in normal operation */
+-	while ((num_read = serial_read_blocking(serial, buf, 2, 10)))
++	while ((num_read = serial_read_blocking(serial, buf, 2, 10)) > 0)
+ 		sr_dbg("swack drops 2 bytes %d %d", buf[0], buf[1]);
+ 
+-	send_serial_str(serial, str);
++	if (num_read < 0) {
++		sr_err("Serial drain failed (%d).", num_read);
++		return SR_ERR;
++	}
++
++	if (send_serial_str(serial, str) != SR_OK)
++		return SR_ERR;
+ 
+ 	/* 1000ms timeout */
+ 	num_read = serial_read_blocking(serial, buf, 1, 1000);

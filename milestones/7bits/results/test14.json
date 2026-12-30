@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test14",
+    "step":  "step14",
+    "startedAt":  "2026-12-30T15:21:24.7557560+08:00",
+    "completedAt":  "2026-12-30T15:21:24.8419220+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-runtime-staging-audit",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-runtime-staging-audit",
+                       "result":  "GO",
+                       "reason":  "step14: Verify two identical fresh development stages, complete file hashes/static PE imports, pinned sources and installed package/licence evidence; explicitly record remaining redistribution gaps. Status: accepted; accepted: 2026-12-30T07:10:46.559Z; evidence: User accepted step14 GO with caveats on 2026-12-30. Two fresh stages build/step14-runtime-a and build/step14-runtime-b have identical3195-file SHA256 inventories and167865613bytes each; every file hash and all131PE static import closures verified. Explicit populated destinations rejected before copying; running build/windows-gui not replaced and all its manifested hashes verified intact. UCRT64 objdump Binutils2.47 and QtDeploy5.15.19 match selected environment. Source pins PulseView af02198741b4e57c9f9b796bd5e6c0f2ae9f2f2b,libsigrok0bc2487778e660f4d3116729b6f4aee2b1996bb0,libsigrokdecode71f451443029322d57376214c330b518efd84f88. Only exact managed desktop Pico ACK correction modifies tracked dependency source. EXE SHA2568BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB,driver856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447 unchanged.35runtime package versions,installed licence hashes and locally cached binary archive hashes inventoried in build/logs/pico-step14-runtime-staging.json.13runner regressions passed; pending test14 correctly NO-GO. Caveats: licence/notice and complete corresponding-source bundles not shipped; no integration top-level licence chosen; Tcl licence text not located in installed package inventory; locked-environment restore and cleanWindows validation pending. Static import closure does not prove all dynamic resources; repeatable staging is not bit-reproducible source building. Redistribution readiness and legal compliance are not certified. No acquisition,GUI restart,firmware change,upload,build,install/update,commit/push or upstream licence changes. Step15 not started.",
+                       "scope":  "Windows software"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Reproducible development-runtime staging, dependency hashes and licensing/source gap inventory",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

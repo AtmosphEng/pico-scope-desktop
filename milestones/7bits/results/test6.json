@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test6",
+    "step":  "step6",
+    "startedAt":  "2026-12-30T15:21:21.1000689+08:00",
+    "completedAt":  "2026-12-30T15:21:21.1840169+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: xiao-generator-upload",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "xiao-generator-upload",
+                       "result":  "GO",
+                       "reason":  "step6: Freshly identify the original XIAO SAMD21, obtain separate upload approval, and verify upload of the current D10 generator binary. Physical waveform measurement belongs to step7. Status: accepted; accepted: 2026-12-29T11:03:24.540Z; evidence: User accepted step6 GO on 2026-12-29. Original XIAO SAMD21 confirmed; microSD removed and D10/signal jumpers disconnected. User separately approved replacing the existing sketch without backup. Saved steptest5 D10 firmware from generator commit 74feb6cca49c9d0d1219e944de9c960be6a56d49: 11380 bytes, SHA256 E1A5B135FF9DAF9BB678FCB965D4BC54280C56C846C0DFFC42D72EDD49ADE667. One approved 1200-bps reset; bootloader VID 2886/PID 002F matched the application\u0027s physical USB location. PlatformIO\u0027s installed BOSSA 1.7 uploader used that explicit bootloader port with erase/write/verify/reset. It found Atmel SMART 0x10010005, wrote 11380 bytes, reported successful device flash checksum verification and exited 0. CPU reset followed by healthy VID 2886/PID 802F application USB restart at the same location. Detailed transient evidence: build/logs/xiao-step6-upload.json and stdout/stderr logs. No physical D10 measurement, Pico port access or acquisition; do not reuse the recorded port mapping.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Identify the XIAO and approve/upload its D10 generator firmware",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

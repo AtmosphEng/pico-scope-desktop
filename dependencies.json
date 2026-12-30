@@ -21,6 +21,6 @@
     "libserialport": "0.1.2-1",
     "libzip": "1.12.1-1",
     "python": "3.14.11-1",
-    "status": "Native x64 build, runtime driver/decoder discovery and visible GUI/demo analog/logic rendering verified; 11 available upstream Windows tests passed; Pico acquisition, memory/recovery and Linux validation pending"
+    "status": "Native x64 build/runtime/GUI and Pico acquisition, bounded repeat and recovery accepted through step13; step14 development staging/hash/licence-source gap audit and step15 tested setup/recovery documentation/acceptance review accepted GO with caveats. Legacy basic acquisition roll-up accepted from existing captures. Bounded memory, calibration/bandwidth, decoding, redistribution licence/source packaging, locked environment restore, clean Windows validation and Linux validation remain pending."
   }
 }

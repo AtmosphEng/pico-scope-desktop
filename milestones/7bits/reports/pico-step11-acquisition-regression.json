@@ -1,0 +1,78 @@
+{
+  "result": "GO",
+  "acceptedAt": "2026-12-30T14:05:34.0450087+08:00",
+  "measuredAt": "2026-12-30T14:04:50.272177+08:00",
+  "captures": [
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step11-dual-analog.sr",
+      "captureBytes": 1389,
+      "sha256": "D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237",
+      "result": "GO",
+      "samplerateHz": 100000,
+      "durationMilliseconds": 100,
+      "channels": [
+        {
+          "channel": "A0",
+          "sampleCount": 10000,
+          "lowPercentileVolts": 0.05139999836683273,
+          "highPercentileVolts": 3.263899803161621,
+          "thresholdVolts": 1.657649900764227,
+          "completeCycles": 99,
+          "frequencyHz": 1001.1123470522804,
+          "dutyPercent": 49.964289358228754,
+          "cycleFrequencyMinHz": 1000.0,
+          "cycleFrequencyMaxHz": 1010.10101010101,
+          "dutyMinPercent": 49.494949494949495,
+          "dutyMaxPercent": 50.505050505050505,
+          "firstSample": 0,
+          "firstTransitionSample": 17
+        },
+        {
+          "channel": "A1",
+          "sampleCount": 10000,
+          "lowPercentileVolts": 0.05139999836683273,
+          "highPercentileVolts": 3.263899803161621,
+          "thresholdVolts": 1.657649900764227,
+          "completeCycles": 99,
+          "frequencyHz": 1001.1123470522804,
+          "dutyPercent": 50.025507601265176,
+          "cycleFrequencyMinHz": 1000.0,
+          "cycleFrequencyMaxHz": 1010.10101010101,
+          "dutyMinPercent": 49.494949494949495,
+          "dutyMaxPercent": 50.505050505050505,
+          "firstSample": 0,
+          "firstTransitionSample": 16
+        }
+      ]
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step11-d2-200khz.sr",
+      "captureBytes": 697,
+      "sha256": "94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D",
+      "result": "GO",
+      "samplerateHz": 200000,
+      "durationMilliseconds": 100,
+      "channel": "D2",
+      "sampleCount": 20000,
+      "unitsizeBytes": 3,
+      "trigger": "falling",
+      "pretriggerPercent": 0,
+      "completeCycles": 99,
+      "frequencyHz": 1001.1629670829752,
+      "dutyPercent": 50.0076138267093,
+      "cycleFrequencyMinHz": 1000.0,
+      "cycleFrequencyMaxHz": 1005.0251256281407,
+      "dutyMinPercent": 49.74874371859296,
+      "dutyMaxPercent": 50.25125628140704,
+      "firstSample": 0,
+      "firstTransitionSample": 100
+    }
+  ],
+  "acquisitionAttempts": 2,
+  "executableSha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+  "driverSha256": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+  "setup": "Approved unchanged XIAO D10 to GP26/A0, GP27/A1, GP2/D2 and common GND; microSD removed, no competing drivers. Fresh passive USB identification PicoCOM66 XIAOCOM25. Corrected runtime launched constrained --clean --dont-scan --driver raspberrypi-pico:conn=COM66.",
+  "procedure": "A0/A1 only 100kHz/channel 10k samples no trigger, then only D2 200kHz 20k samples falling edge with pretrigger reopened verified0. Both completed and returned to Run; saved unique names. No rewiring, USB cycle, firmware change, upload or build.",
+  "method": "ZIP CRC and exact enabled-channel/rate metadata and sample shapes verified. Analog little-endian float32 threshold midpoint of 10th/90th percentile. Logic three-byte units D2bit0. Every complete rising-to-rising cycle must contain one falling edge and meet950-1050Hz45-55percent. Digital initialLOW and first transition90-110samples.",
+  "limits": "Acquisition-setting regression only; multiplexed analog ADC not simultaneous sampling. Volts and nominal sample timebase uncalibrated. Not bandwidth, skew, crosstalk, decoding, long-term reliability or bounded-memory certification."
+}

@@ -1,0 +1,364 @@
+{
+  "milestone": "7bits",
+  "createdAt": "2026-12-30T20:47:26.955365+08:00",
+  "previousIntegrationHead": "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+  "firmwareCommit": "9b7d1442be236d38c87959eb1475ce17a6e2cdd9",
+  "pulseviewCommit": "af02198741b4e57c9f9b796bd5e6c0f2ae9f2f2b",
+  "dependencies": {
+    "libsigrok": "0bc2487778e660f4d3116729b6f4aee2b1996bb0",
+    "libsigrokdecode": "71f451443029322d57376214c330b518efd84f88"
+  },
+  "managedDependencyCorrection": "libsigrok-ack.patch",
+  "analogueSampleBits": 7,
+  "acceptedCaptureCount": 29,
+  "preservedFailedCaptureCount": 1,
+  "testsGo": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "sourceDocumentationSha256": "04D360473CA95B02CE315F4F1B2B6BA90C6066DD1746D3690EA896B1FB5BBE26",
+  "lessonsLearnedSha256": "3E1A29F2ED3BA569BE3C116E7B79C6655FA479E532985537852F5BF299C9BD89",
+  "qualification": "Historical test/report hashes and HEADs are preserved as observed. Later checkpoint documentation additions do not rewrite that evidence. Not 12-bit acquisition, calibrated performance or standalone distribution.",
+  "privateGeneratorBinariesIncluded": false,
+  "files": [
+    {
+      "path": "captures\\step10-corrected-recovery.sr",
+      "sha256": "F3FC239ED50DD66CC63D3D902D41C7464E19F37B6CB129F41ED6F9F40808DDDC",
+      "bytes": 573
+    },
+    {
+      "path": "captures\\step10-corrected-repeat1.sr",
+      "sha256": "8A4CCC6983903594E38A4D55EA82600A46AA6494D29ADF8943C156329807670F",
+      "bytes": 579
+    },
+    {
+      "path": "captures\\step10-corrected-repeat2.sr",
+      "sha256": "72AB04BBD4DBA67F9180F74B444B062C02288313AAF6D0A072A389841B5A3A12",
+      "bytes": 575
+    },
+    {
+      "path": "captures\\step10-corrected-repeat3.sr",
+      "sha256": "80C8CC938E96533924238EDB278525427BA98DE354A59D94D495DE37EA0C6386",
+      "bytes": 576
+    },
+    {
+      "path": "captures\\step11-d2-200khz.sr",
+      "sha256": "94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step11-dual-analog.sr",
+      "sha256": "D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237",
+      "bytes": 1389
+    },
+    {
+      "path": "captures\\step12-analog-roundtrip.sr",
+      "sha256": "998D4970635DC3CAFEABD0BBCA6E9FC5C1407C8517E6AA9FDED2769D5AFEECA0",
+      "bytes": 1389
+    },
+    {
+      "path": "captures\\step12-logic-roundtrip.sr",
+      "sha256": "7ACCF3EE48CFEFA463116767B074FF962BE0D3C47C3F69A6B462776FF6535E3A",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat01.sr",
+      "sha256": "098B0961FD0CC6B53218C2668350B73AEECC233DBC7C1411DAFE40968DBBE5DE",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat02.sr",
+      "sha256": "1A1D9436AF7D0818C8CFC7EFD8F1F3393F434CB9A9C9C76FBCFDD64D0C19B63D",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat03.sr",
+      "sha256": "A79B416A297F369BFF24E57787ACE56ADFA3479A3622A3307D42F605124B7523",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat04.sr",
+      "sha256": "A4CBA8612578020E85DAFFB18D487F5110ED6221B88FE6F1442ACE5D7364889E",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat05.sr",
+      "sha256": "C7D35D753B14B665C29D5EDE5E25991F0E450791C3DC54B768D38E1EC7517E6A",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat06.sr",
+      "sha256": "0D8EDFF73738ABAD95324592B49C76A2E6DE95EF909FDF37249751A0FFEEA508",
+      "bytes": 696
+    },
+    {
+      "path": "captures\\step13-corrected-repeat07.sr",
+      "sha256": "C4ADDAF7D23725BB612CD50D0B97FC768D273706B28541096463A69896B5E696",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat08.sr",
+      "sha256": "1DF720445E82C6F78262D120BAC60F2F8D6F84E09D2EF1CD83AF81B973A4061B",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat09.sr",
+      "sha256": "156B8482BF2C3D4B1AA5988155EED2492B4E316B1B612E6BC5FDBD252417B44E",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat10.sr",
+      "sha256": "A15759CED5740EC18C4D97C260A7C58B5AD1A2F3D562F59CC0964DE574AF9F2E",
+      "bytes": 696
+    },
+    {
+      "path": "captures\\step13-corrected-repeat11.sr",
+      "sha256": "9DB9A04ED6526DE6F25C958548F60E65FCA2C14EA1704AD059E84D2D39F83239",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat12.sr",
+      "sha256": "4FCBCAE45CB81598885E42E3AF1B0E029D3071E6FB48E849047F1004677C7201",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat13.sr",
+      "sha256": "4D957D433D841E917271DAC34F2D19621152A62102FF17B02A26F6D8015BD9CB",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-corrected-repeat14.sr",
+      "sha256": "5138719E4E6B5B16AA6730CA06EEBD8444E686792CD3D4FA77F982AEC9A71A60",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat15.sr",
+      "sha256": "416AACB10E57DE7CAAE9EECAEC5C5BFD70E32F6E562C1B118B20D64BC8E1E2AE",
+      "bytes": 697
+    },
+    {
+      "path": "captures\\step13-corrected-repeat16.sr",
+      "sha256": "2CF2E83843220739A5A4B16E2F717D9A63150373E8DCF75205981C6DC2B9BB2E",
+      "bytes": 695
+    },
+    {
+      "path": "captures\\step13-repeat01.sr",
+      "sha256": "B5D5225E63686A39C77F77AAF4E6D5CA65D1EE06BE844258B84EA12E2C5962E2",
+      "bytes": 700
+    },
+    {
+      "path": "captures\\step7-a0.sr",
+      "sha256": "32B50BF3D302942401290E6FB0D9437C0CF7092EBF72EE49CE21A2D7CD0018E0",
+      "bytes": 1056
+    },
+    {
+      "path": "captures\\step8-a0-wave-a1-ground.sr",
+      "sha256": "6DC1B4B58047520D05AE3E1B102E2B5F920979D19591E1576B6900D42C325FA9",
+      "bytes": 1091
+    },
+    {
+      "path": "captures\\step8-both-wave.sr",
+      "sha256": "69D02549772DC2D8FCCCD2316291DBE277249E42F0880B61F748FB0261C9ACE2",
+      "bytes": 1902
+    },
+    {
+      "path": "captures\\step9-d2-falling.sr",
+      "sha256": "5047067F0B50F681D21474609A7DCF75C2FC60A7122C9A2A305234B8EF136EC3",
+      "bytes": 569
+    },
+    {
+      "path": "captures\\step9-d2-rising.sr",
+      "sha256": "72E5A3E51B590703E360A67FEBA430B9046A69499B787D1044C6FCC16E103FA7",
+      "bytes": 575
+    },
+    {
+      "path": "COPYING-libsigrok",
+      "sha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "bytes": 35821
+    },
+    {
+      "path": "COPYING-PulseView",
+      "sha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "bytes": 35821
+    },
+    {
+      "path": "libsigrok-4.dll",
+      "sha256": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+      "bytes": 2540395
+    },
+    {
+      "path": "libsigrok-ack.patch",
+      "sha256": "67E848CC7A7346A2AABA3A89B694F5DA704F4CF874A4C5D520FEC0BCB85A2DAA",
+      "bytes": 906
+    },
+    {
+      "path": "pico_rel3_baseline.uf2",
+      "sha256": "D1F6BC499DF44CDB5F2F33587D5BEA4CD7186D6EAB7C15DF0E53568C569847BB",
+      "bytes": 139264
+    },
+    {
+      "path": "pulseview-test.exe",
+      "sha256": "2DB470B4C8160C620F54D216FB46A478A803F47BA1146E4AF8AE037FC5D5B8C2",
+      "bytes": 17241795
+    },
+    {
+      "path": "pulseview.exe",
+      "sha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+      "bytes": 16024737
+    },
+    {
+      "path": "raspberrypi-pico-protocol.c",
+      "sha256": "113D7809401900E0B89D01A50D91CEB611C3D7CAEF5890B15566AA3157831C2B",
+      "bytes": 30228
+    },
+    {
+      "path": "README.md",
+      "sha256": "1E9A0F93F7AC672D12F0753ABAE4232018F0CABB12797B0BA150BD1016B3E3D9",
+      "bytes": 3670
+    },
+    {
+      "path": "reports\\pico-flash.json",
+      "sha256": "DD89B99CE6919BEA8AC8F8CD0490A005FA7194C57C816732FD5C6AB210D322A8",
+      "bytes": 522
+    },
+    {
+      "path": "reports\\pico-identification-postflash.json",
+      "sha256": "8F4C519750A464C5807BE8F7F6AE24B56B89D177A9FEF367BFF34320F2F5D676",
+      "bytes": 469
+    },
+    {
+      "path": "reports\\pico-step10-corrected-repeat-recovery-measurement.json",
+      "sha256": "F531F1C874C07F3413BD662645B4D83C15E735A859F396266CD2242CFA376D43",
+      "bytes": 5324
+    },
+    {
+      "path": "reports\\pico-step11-acquisition-regression.json",
+      "sha256": "CE670308D6DAB5794D4C2ECC26D158215752D3D5FC17379319CEFCAECDFDE52F",
+      "bytes": 3929
+    },
+    {
+      "path": "reports\\pico-step12-capture-usability.json",
+      "sha256": "38A0D19BB3F2FD10C4163CDDC571D7CCFDE8CA84C7779FF0757A5BA45137097F",
+      "bytes": 4157
+    },
+    {
+      "path": "reports\\pico-step13-bounded-repeat-exercise.json",
+      "sha256": "F5BDDBB71BDD915221BC5E75584371DAB378D8ECA75387558635F20FFD5C892F",
+      "bytes": 106173
+    },
+    {
+      "path": "reports\\pico-step13-corrected-captures.jsonl",
+      "sha256": "E12F0DD6834B864C98C8475CDC12BC45B6534EE92242D4A71AE13AD81FB9318A",
+      "bytes": 9390
+    },
+    {
+      "path": "reports\\pico-step13-corrected-memory.jsonl",
+      "sha256": "065E7DE5A12711CAE552DF36D4EEF942B77484C1FAD7BFEE513224BABEC947DB",
+      "bytes": 65328
+    },
+    {
+      "path": "reports\\pico-step13-corrected-schedule.json",
+      "sha256": "BA5F5ED0EFE211D444AB887F26F851F1470560D8DB799129FD1D3C2F8031E94F",
+      "bytes": 157
+    },
+    {
+      "path": "reports\\pico-step14-runtime-staging.json",
+      "sha256": "7A639B043DF13BE57E01572C93047961DD3D5E26D3840FABDFC8C756BF339FEE",
+      "bytes": 108662
+    },
+    {
+      "path": "reports\\pico-step15-documentation-acceptance-review.json",
+      "sha256": "98206DBD0C1FAD7559EEF12E68A916A39AB5DE1DF3AC8B4ECFA60B6E05B360EE",
+      "bytes": 14804
+    },
+    {
+      "path": "reports\\pico-step7-a0-measurement.json",
+      "sha256": "7721DC9C3C57D1EF62CDCE92BC67AEFE5206205A46652B544E8DE15AB6D5CBBA",
+      "bytes": 1750
+    },
+    {
+      "path": "reports\\pico-step8-dual-measurement.json",
+      "sha256": "80610D9A37BE29E6FE3DF865C077912E40F411E5DE615871CE638F09C9F27014",
+      "bytes": 4277
+    },
+    {
+      "path": "reports\\pico-step9-logic-trigger-measurement.json",
+      "sha256": "F4BC7A80E025B4745046B5EE22B80DB76953277BEC83805463766C24C1CAE509",
+      "bytes": 2601
+    },
+    {
+      "path": "reports\\xiao-step6-upload.json",
+      "sha256": "CC89B4EAA037DE852432BD5933FFCC33550D1501BE6B96888DE8D43097D801EF",
+      "bytes": 2603
+    },
+    {
+      "path": "results\\test10.json",
+      "sha256": "45475A64377006EEEDC8C567DAD61A3A8873DA9BA87D8F584370160227E781E7",
+      "bytes": 8358
+    },
+    {
+      "path": "results\\test11.json",
+      "sha256": "8FA082F4D1E3281647B366C5DA952FD39F58EC3E9801B38808D10B0FFC4F323E",
+      "bytes": 7440
+    },
+    {
+      "path": "results\\test12.json",
+      "sha256": "12D44EAE2AC924C2AD75E82BB1E2E35F3AD70A3D626B27C06F00B4FA5AE5331A",
+      "bytes": 7182
+    },
+    {
+      "path": "results\\test13.json",
+      "sha256": "DA3C972EC53755D10D83679AD5FC238CA8C6D8F2736E8E712050DF6BA6548785",
+      "bytes": 7322
+    },
+    {
+      "path": "results\\test14.json",
+      "sha256": "E5CB30683B0B9BDCA5D7EB8FBBC141697F03BA2DDF076254E1CED3AFA8EA7659",
+      "bytes": 7423
+    },
+    {
+      "path": "results\\test15.json",
+      "sha256": "79DC881CB2A7E7DE92129A05AFA0B5445CCC60169AD3EAC199DD6BEC5ABEE42A",
+      "bytes": 7042
+    },
+    {
+      "path": "results\\test5.json",
+      "sha256": "0FB1CB24B81C9D30F5FF05480B5CE0655995AB852C3EC90F8F72EA495722ACF4",
+      "bytes": 18292
+    },
+    {
+      "path": "results\\test6.json",
+      "sha256": "F564D562EDFE730165246109419C430721148BE69EEF10136F5D405C668BF74C",
+      "bytes": 6720
+    },
+    {
+      "path": "results\\test7.json",
+      "sha256": "DFAA49EAA73A88406117DD9857B93D0BA2F0D8457483E5E341D9F708FAF2BD00",
+      "bytes": 7421
+    },
+    {
+      "path": "results\\test8.json",
+      "sha256": "E136A737EE2E6CA48206F64B999695EB0723AAF42CA4A19DA25BEB1F4F132437",
+      "bytes": 7670
+    },
+    {
+      "path": "results\\test9.json",
+      "sha256": "07766E0FFD4190000FE1B9BB7B58720ED24D22EEF7F5D97AEAC3430CC6F868EC",
+      "bytes": 7656
+    },
+    {
+      "path": "runtime-manifest.json",
+      "sha256": "4F34247F5F4D433ED11E622E91F28B20B1CAD5E7C3B4C4B5A4617721DCF5AF98",
+      "bytes": 768211
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test12",
+    "step":  "step12",
+    "startedAt":  "2026-12-30T15:21:23.8728578+08:00",
+    "completedAt":  "2026-12-30T15:21:23.9521091+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-capture-usability",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-capture-usability",
+                       "result":  "GO",
+                       "reason":  "step12: Verify saved analog/logic capture Save and Reload round trips, zoom, scrolling and file configuration switching without hardware acquisition. Status: accepted; accepted: 2026-12-30T14:17:47.2325754+08:00; evidence: User accepted step12 GO on 2026-12-30. Existing corrected PulseView process11400 opened accepted step11 analog and dedicated step12 analog/logic copies. Ctrl+S exported each copy; fresh timestamps verified. Every decompressed ZIP member, metadata and sample payload equals the exact accepted original; CRC passed. A0/A1 each10000 float32 samples at100kHz; D2 20000 three-byte units at200kHz. Reload of each copy rendered expected traces; analog-to-logic-to-analog Open switching passed. Zoom In narrowed labeled ticks from5ms to2ms with visible36-64ms range; horizontal thumb drag shifted digital view to50-78ms; Zoom Out expanded to44-86ms; Zoom to Fit restored full100ms at5ms ticks. Analog vertical scrollbar changed-647 to-300 and traces moved upward. Save As split-menu access not verified; tested existing-path Save on guarded separate copies instead. An early Save-control action re-saved the step11 analog archive; only eight ZIP time fields differed. Restored those fields only after reproducing exact accepted SHA256 D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237. Digital original SHA256 94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D unchanged. PulseView Save also writes .pvs sidecars; those are not setup-restoration certification. Details build/logs/pico-step12-capture-usability.json. No new acquisition, hardware configuration change, firmware/upload/build/USB cycle/commit/push or UART testing. Step13 not started.",
+                       "scope":  "Windows GUI"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Saved-capture save/reopen, zoom, scrolling and analog/logic switching usability",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-repeat-recovery-smoke",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

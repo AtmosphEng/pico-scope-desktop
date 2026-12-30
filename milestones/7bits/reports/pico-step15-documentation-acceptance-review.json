@@ -1,0 +1,320 @@
+{
+  "result": "GO",
+  "acceptanceStatus": "accepted",
+  "acceptedAt": "2026-12-30T07:26:45.313Z",
+  "measuredAt": "2026-12-30T15:28:48.164133+08:00",
+  "qualification": "Numbered Windows bench milestones and documentation review only; broader instrument/release acceptance remains limited.",
+  "currentMilestoneTests": [
+    {
+      "test": "test5",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:19:15.7881793+08:00",
+      "completedAt": "2026-12-30T15:19:24.7775601+08:00"
+    },
+    {
+      "test": "test6",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:21.1000689+08:00",
+      "completedAt": "2026-12-30T15:21:21.1840169+08:00"
+    },
+    {
+      "test": "test7",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:21.6234456+08:00",
+      "completedAt": "2026-12-30T15:21:21.7189645+08:00"
+    },
+    {
+      "test": "test8",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:22.0857739+08:00",
+      "completedAt": "2026-12-30T15:21:22.1694109+08:00"
+    },
+    {
+      "test": "test9",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:22.5342907+08:00",
+      "completedAt": "2026-12-30T15:21:22.6168725+08:00"
+    },
+    {
+      "test": "test10",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:22.9762602+08:00",
+      "completedAt": "2026-12-30T15:21:23.0524146+08:00"
+    },
+    {
+      "test": "test11",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:23.4190891+08:00",
+      "completedAt": "2026-12-30T15:21:23.5009411+08:00"
+    },
+    {
+      "test": "test12",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:23.8728578+08:00",
+      "completedAt": "2026-12-30T15:21:23.9521091+08:00"
+    },
+    {
+      "test": "test13",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:24.3067614+08:00",
+      "completedAt": "2026-12-30T15:21:24.3857809+08:00"
+    },
+    {
+      "test": "test14",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:21:24.7557560+08:00",
+      "completedAt": "2026-12-30T15:21:24.8419220+08:00"
+    },
+    {
+      "test": "test15",
+      "result": "GO",
+      "startedAt": "2026-12-30T15:28:47.7965085+08:00",
+      "completedAt": "2026-12-30T15:28:47.8835248+08:00"
+    }
+  ],
+  "runnerRegressionCasesPassed": 13,
+  "managedFixRegressionCasesPassed": 6,
+  "availableUpstreamWindowsTestCases": 11,
+  "availableUpstreamWindowsAssertions": 31457521,
+  "disabledUpstreamWindowsSuites": [
+    "analog segment",
+    "logic segment"
+  ],
+  "acceptedCaptureCount": 29,
+  "verifiedCaptureCountIncludingFailedEvidence": 30,
+  "captures": [
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step10-corrected-recovery.sr",
+      "sha256": "F3FC239ED50DD66CC63D3D902D41C7464E19F37B6CB129F41ED6F9F40808DDDC",
+      "bytes": 573,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step10-corrected-repeat1.sr",
+      "sha256": "8A4CCC6983903594E38A4D55EA82600A46AA6494D29ADF8943C156329807670F",
+      "bytes": 579,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step10-corrected-repeat2.sr",
+      "sha256": "72AB04BBD4DBA67F9180F74B444B062C02288313AAF6D0A072A389841B5A3A12",
+      "bytes": 575,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step10-corrected-repeat3.sr",
+      "sha256": "80C8CC938E96533924238EDB278525427BA98DE354A59D94D495DE37EA0C6386",
+      "bytes": 576,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step11-d2-200khz.sr",
+      "sha256": "94138028C7D344B10E4975C2D229CDBFA78FF5E152362B878D9F3F077E31C27D",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step11-dual-analog.sr",
+      "sha256": "D83E9A7EEC7976E9DA91FB3411C018011C9D5913C9A8851B650AD0BEF2712237",
+      "bytes": 1389,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step12-analog-roundtrip.sr",
+      "sha256": "998D4970635DC3CAFEABD0BBCA6E9FC5C1407C8517E6AA9FDED2769D5AFEECA0",
+      "bytes": 1389,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step12-logic-roundtrip.sr",
+      "sha256": "7ACCF3EE48CFEFA463116767B074FF962BE0D3C47C3F69A6B462776FF6535E3A",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat01.sr",
+      "sha256": "098B0961FD0CC6B53218C2668350B73AEECC233DBC7C1411DAFE40968DBBE5DE",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat02.sr",
+      "sha256": "1A1D9436AF7D0818C8CFC7EFD8F1F3393F434CB9A9C9C76FBCFDD64D0C19B63D",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat03.sr",
+      "sha256": "A79B416A297F369BFF24E57787ACE56ADFA3479A3622A3307D42F605124B7523",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat04.sr",
+      "sha256": "A4CBA8612578020E85DAFFB18D487F5110ED6221B88FE6F1442ACE5D7364889E",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat05.sr",
+      "sha256": "C7D35D753B14B665C29D5EDE5E25991F0E450791C3DC54B768D38E1EC7517E6A",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat06.sr",
+      "sha256": "0D8EDFF73738ABAD95324592B49C76A2E6DE95EF909FDF37249751A0FFEEA508",
+      "bytes": 696,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat07.sr",
+      "sha256": "C4ADDAF7D23725BB612CD50D0B97FC768D273706B28541096463A69896B5E696",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat08.sr",
+      "sha256": "1DF720445E82C6F78262D120BAC60F2F8D6F84E09D2EF1CD83AF81B973A4061B",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat09.sr",
+      "sha256": "156B8482BF2C3D4B1AA5988155EED2492B4E316B1B612E6BC5FDBD252417B44E",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat10.sr",
+      "sha256": "A15759CED5740EC18C4D97C260A7C58B5AD1A2F3D562F59CC0964DE574AF9F2E",
+      "bytes": 696,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat11.sr",
+      "sha256": "9DB9A04ED6526DE6F25C958548F60E65FCA2C14EA1704AD059E84D2D39F83239",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat12.sr",
+      "sha256": "4FCBCAE45CB81598885E42E3AF1B0E029D3071E6FB48E849047F1004677C7201",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat13.sr",
+      "sha256": "4D957D433D841E917271DAC34F2D19621152A62102FF17B02A26F6D8015BD9CB",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat14.sr",
+      "sha256": "5138719E4E6B5B16AA6730CA06EEBD8444E686792CD3D4FA77F982AEC9A71A60",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat15.sr",
+      "sha256": "416AACB10E57DE7CAAE9EECAEC5C5BFD70E32F6E562C1B118B20D64BC8E1E2AE",
+      "bytes": 697,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-corrected-repeat16.sr",
+      "sha256": "2CF2E83843220739A5A4B16E2F717D9A63150373E8DCF75205981C6DC2B9BB2E",
+      "bytes": 695,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step13-repeat01.sr",
+      "sha256": "B5D5225E63686A39C77F77AAF4E6D5CA65D1EE06BE844258B84EA12E2C5962E2",
+      "bytes": 700,
+      "accepted": false
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step7-a0.sr",
+      "sha256": "32B50BF3D302942401290E6FB0D9437C0CF7092EBF72EE49CE21A2D7CD0018E0",
+      "bytes": 1056,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step8-a0-wave-a1-ground.sr",
+      "sha256": "6DC1B4B58047520D05AE3E1B102E2B5F920979D19591E1576B6900D42C325FA9",
+      "bytes": 1091,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step8-both-wave.sr",
+      "sha256": "69D02549772DC2D8FCCCD2316291DBE277249E42F0880B61F748FB0261C9ACE2",
+      "bytes": 1902,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step9-d2-falling.sr",
+      "sha256": "5047067F0B50F681D21474609A7DCF75C2FC60A7122C9A2A305234B8EF136EC3",
+      "bytes": 569,
+      "accepted": true
+    },
+    {
+      "capture": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\captures\\step9-d2-rising.sr",
+      "sha256": "72E5A3E51B590703E360A67FEBA430B9046A69499B787D1044C6FCC16E103FA7",
+      "bytes": 575,
+      "accepted": true
+    }
+  ],
+  "runtimeSha256": {
+    "pulseview.exe": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+    "libsigrok-4.dll": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447"
+  },
+  "documentationSha256": "C10450579CD9D9CD809D3BA616A404ED2E2607368CCCCBF40E9402A1FF846474",
+  "localDocumentationLinksVerified": 10,
+  "sourceIntegrityCorrection": "test5 now invokes the shared exact managed ACK verifier with --check. It rejects pristine/unexpected source without writing. UART capability assertions removed.",
+  "testedDocumentation": [
+    "Approved RP2040/XIAO D10 wiring, common GND, microSD removal, input limits and safe USB order.",
+    "Fresh port identification and constrained startup; exact A0/A1 and D2 rate/count/trigger values.",
+    "Committed selectors and independently reopened Pre-trigger capture ratio0percent; keyboard-only failure documented.",
+    "Finite Run completion, Save/Open/Reload and unique capture preservation, ZIP timestamp caveat.",
+    "Existing-device reconnect plus reapplication of settings; Space shortcut hazard and explicit blocked-automation handoff."
+  ],
+  "remainingAcceptance": [
+    {
+      "id": "windows-usability-recovery",
+      "status": "pending",
+      "scope": "Windows hardware",
+      "description": "Verify visible GUI operation, bounded memory use and Pico disconnect/reconnect recovery.",
+      "evidence": "Broad bounded-memory acceptance remains pending. Visible GUI and saved-file usability are accepted in steps5/12; corrected same-process Pico USB disconnect/reconnect recovery was accepted in step10. Step13 has312nonuniform responsive memory observations during a fifteen-minute repeat exercise, private growth10350592bytes, but no agreed maximum-memory threshold or leak certification. See windows-repeat-recovery-smoke,windows-capture-usability,windows-bounded-repeat-exercise. Do not report GUI/reconnect as untested or treat bounded-duration observations as bounded-memory proof."
+    },
+    {
+      "id": "debian-i386-build",
+      "status": "pending",
+      "scope": "Debian software",
+      "description": "Verify native i386 build, runtime Pico driver/decoder discovery and available tests on Debian 12.",
+      "evidence": ""
+    },
+    {
+      "id": "debian-pico-acquisition",
+      "status": "pending",
+      "scope": "Debian hardware",
+      "description": "Verify two analog channels against known safe signals and a representative logic capture on Debian.",
+      "evidence": ""
+    },
+    {
+      "id": "eee-usability-recovery",
+      "status": "pending",
+      "scope": "Debian hardware",
+      "description": "Verify 1024x600 GUI usability, bounded memory, capture responsiveness and disconnect/reconnect on the Eee PC.",
+      "evidence": ""
+    }
+  ],
+  "redistributionGaps": [
+    "Fresh-machine runtime validation remains pending; static PE import closure on this Windows host does not cover all dynamic/runtime behavior.",
+    "Fresh stages contain no dedicated upstream/package licence bundle; installed licence texts and hashes are inventoried but not shipped.",
+    "No complete corresponding-source distribution is assembled for frontend, modified libsigrok, decoding or bundled third-party dependencies.",
+    "Integration repository has no top-level licence declaration; do not assign one without owner approval.",
+    "Staging is repeatable from this installed UCRT64 environment, not a fresh-machine or bit-reproducible source build. Cached binary package archives are inventoried where present, but the deployment script does not restore a locked archive set.",
+    "The live development stage contains generated .pvs/Python cache files outside its manifest. They are not part of the fresh staging outputs."
+  ],
+  "limits": "No new acquisitions or hardware changes, no application/firmware build, install/update, commit or push. Temporary actual-helper C harness compiled with verified UCRT64 GCC16.2.0-9,x86_64-w64-mingw32. Fresh-machine/redistribution, calibration/bandwidth, bounded memory/leak/no-signal timeout, representative decoding, optional hardware external trigger and Debian/Eee PC validation not certified. No UART tests."
+}

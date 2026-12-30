@@ -1,3 +1,5 @@
+param([ValidateNotNullOrEmpty()][string]$DestinationPath)
+
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $toolBin = 'C:\msys64\ucrt64\bin'
@@ -5,6 +7,15 @@ $objdump = Join-Path $toolBin 'objdump.exe'
 $deployQt = Join-Path $toolBin 'windeployqt-qt5.exe'
 $source = Join-Path $root 'build\windows-pulseview\pulseview.exe'
 $destination = Join-Path $root 'build\windows-gui'
+if ($DestinationPath) {
+    $destination = [System.IO.Path]::GetFullPath($DestinationPath)
+    if (Test-Path -LiteralPath $destination) {
+        if (-not (Test-Path -LiteralPath $destination -PathType Container) -or
+            @(Get-ChildItem -LiteralPath $destination -Force).Count -gt 0) {
+            throw 'DestinationPath must be a new or empty directory for reproducible staging.'
+        }
+    }
+}
 
 foreach ($file in @($source, $objdump, $deployQt)) {
     if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
@@ -62,7 +73,8 @@ $manifest = [ordered]@{
     sourceExecutableSha256 = (Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash
     runtimeRoot = 'C:\msys64\ucrt64'
     files = @(Get-ChildItem -LiteralPath $destination -Recurse -File |
-        Where-Object { $_.Name -ne 'runtime-manifest.json' } | ForEach-Object {
+        Where-Object { $_.Name -ne 'runtime-manifest.json' } |
+        Sort-Object FullName | ForEach-Object {
         [pscustomobject]@{
             path = $_.FullName.Substring($destination.Length + 1)
             sha256 = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash

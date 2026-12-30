@@ -1,0 +1,114 @@
+﻿{
+    "test":  "test10",
+    "step":  "step10",
+    "startedAt":  "2026-12-30T15:21:22.9762602+08:00",
+    "completedAt":  "2026-12-30T15:21:23.0524146+08:00",
+    "result":  "GO",
+    "sourceCommit":  "0da8e0db60c3d9cf8d795f08e164550b53a37339",
+    "checks":  [
+                   {
+                       "name":  "Acceptance scope version",
+                       "result":  "GO",
+                       "reason":  "Expected windows-30-minute-milestones-v2; observed windows-30-minute-milestones-v2",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "Required acceptance record: windows-repeat-recovery-smoke",
+                       "result":  "GO",
+                       "reason":  "Exactly one required record must exist; missing or duplicate records prevent GO.",
+                       "scope":  "Acceptance"
+                   },
+                   {
+                       "name":  "windows-repeat-recovery-smoke",
+                       "result":  "GO",
+                       "reason":  "step10: Perform a short repeat-capture/reconnect smoke test with recorded memory observations and an electrically safe recovery procedure; not long-term stability or bounded-memory certification. Status: accepted; accepted: 2026-12-30T12:54:06.4363481+08:00; evidence: User accepted corrected-runtime step10 GO on 2026-12-30 with narrow limits. Yesterday\u0027s failed attempt and its correction remain preserved in build/logs/pico-step10-repeat-recovery-measurement.json and timestamped test10 NO-GO. Desktop libsigrok revision 0bc2487778e660f4d3116729b6f4aee2b1996bb0 plus reproducible scripts/apply-libsigrok-fixes.py correction to send_serial_w_ack: terminate negative drain reads and propagate command-write failure. Four focused actual-helper error/success regressions passed; verified UCRT64 GCC16.2.0-9 Windows x64 incremental libsigrok build/install succeeded. Corrected staged libsigrok-4.dll SHA256 856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447; runtime manifest updated. PulseView executable unchanged SHA256 8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB. User closed yesterday\u0027s frozen app and reloaded VS Code before testing today; controlled startup --clean --dont-scan --driver raspberrypi-pico:conn=COM66 after fresh passive identification. Approved unchanged XIAO D10 to GP2/D2, GP26/A0, GP27/A1 and common GND, microSD removed, no competing drivers. Only D2 enabled, all analog/D3-D22 disabled; 100000 Hz, 10000 samples, falling edge and verified zero pretrigger. Exactly three repeats and one recovery acquisition completed and were saved under unique step10-corrected-repeat1/2/3.sr and step10-corrected-recovery.sr names. All ZIP CRC/metadata/sample-count checks and all 99 complete cycles per capture met 950-1050 Hz/45-55 percent duty; each starts LOW, first transition sample50. Means: repeat1 1001.517451 Hz/50.005102 percent, repeat2 and repeat3 1001.416144 Hz/50 percent, recovery 1000.808734 Hz/50.010203 percent. Safe USB disconnect XIAO first/Pico second verified both absent; reconnect Pico first/XIAO second verified COM66/COM25. Same PulseView PID3692 survived the entire USB cycle without restarting. Existing-device menu reselection closed/reopened connection; no scan needed. Reapplied falling trigger after session recreation and reopened pretrigger to verify0. Seven process-memory observations: private baseline101269504, after repeat3 114900992 (+13631488), after recovery121704448 (+20434944); observations only, not bounded-memory or leak certification. Combined hashes and measurements: build/logs/pico-step10-corrected-repeat-recovery-measurement.json; runtime evidence pico-step10-corrected-runtime.json. Short repeat/reconnect smoke only, not soak, no-signal timeout, calibration or external hardware trigger certification. Pico firmware unchanged; no uploads, commits, pushes or step11 work.",
+                       "scope":  "Windows hardware"
+                   }
+               ],
+    "scopeVersion":  "windows-30-minute-milestones-v2",
+    "milestone":  "Short repeat-capture/reconnect/memory-observation smoke test",
+    "timeboxMinutes":  30,
+    "deferredChecks":  [
+                           {
+                               "id":  "windows-documentation-acceptance-review",
+                               "status":  "pending",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-runtime-staging-audit",
+                               "status":  "accepted",
+                               "scope":  "Windows software"
+                           },
+                           {
+                               "id":  "windows-bounded-repeat-exercise",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-capture-usability",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-acquisition-regression",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "xiao-generator-upload",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-first-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-dual-analog-capture",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-logic-trigger",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-gui-demo",
+                               "status":  "accepted",
+                               "scope":  "Windows GUI"
+                           },
+                           {
+                               "id":  "windows-pico-identification",
+                               "status":  "accepted",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "windows-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Windows hardware"
+                           },
+                           {
+                               "id":  "debian-i386-build",
+                               "status":  "pending",
+                               "scope":  "Debian software"
+                           },
+                           {
+                               "id":  "debian-pico-acquisition",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           },
+                           {
+                               "id":  "eee-usability-recovery",
+                               "status":  "pending",
+                               "scope":  "Debian hardware"
+                           }
+                       ],
+    "limitations":  "Only this numbered milestone is assessed. Deferred checks are not passed or certified; tests never upload or access hardware."
+}

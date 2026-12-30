@@ -1,0 +1,3049 @@
+{
+  "result": "GO",
+  "acceptanceStatus": "accepted",
+  "acceptedAt": "2026-12-30T07:10:46.559Z",
+  "qualification": "GO with caveats: development staging and gap inventory accepted; redistribution readiness and legal compliance are not certified.",
+  "runnerRegressionCasesPassed": 13,
+  "pendingAcceptanceGate": "NO-GO as expected",
+  "acceptedAcceptanceGate": "Fresh test14 GO; build/test-results/test14/latest.json",
+  "measuredAt": "2026-12-30T15:01:04.895552+08:00",
+  "stageRoots": [
+    "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\step14-runtime-a",
+    "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\step14-runtime-b"
+  ],
+  "twoFreshStagesIdentical": true,
+  "fileCount": 3195,
+  "totalBytes": 167865613,
+  "executableSha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+  "driverSha256": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+  "peFileCount": 131,
+  "peInventory": [
+    {
+      "path": "iconengines\\qsvgicon.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-svg",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Svg.dll"
+      ]
+    },
+    {
+      "path": "imageformats\\qgif.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "imageformats\\qico.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "imageformats\\qjpeg.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "libjpeg-8.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "imageformats\\qsvg.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-svg",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Svg.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_asyncio.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_bisect.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_blake2.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_bz2.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "libbz2-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_cn.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_hk.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_iso2022.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_jp.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_kr.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_codecs_tw.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_csv.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_ctypes.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "libffi-8.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "ole32.dll",
+        "OLEAUT32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_ctypes_test.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "OLEAUT32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_curses.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libncursesw6.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_curses_panel.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libpanelw6.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_decimal.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "libmpdec-4.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_elementtree.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_hashlib.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "libcrypto-4-x64.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_heapq.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_hmac.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_interpchannels.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_interpqueues.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_interpreters.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_json.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_lsprof.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_lzma.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "liblzma-5.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_md5.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_multibytecodec.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_multiprocessing.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_overlapped.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_pickle.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_queue.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_random.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_remote_debugging.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_sha1.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_sha2.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_sha3.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_socket.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "RPCRT4.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_sqlite3.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libsqlite3-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_ssl.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "CRYPT32.dll",
+        "libcrypto-4-x64.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libssl-4-x64.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_statistics.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_struct.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testbuffer.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testcapi.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testclinic.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testclinic_limited.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testconsole.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testimportmultiple.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testinternalcapi.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testlimitedcapi.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testmultiphase.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_testsinglephase.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_tkinter.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "tcl86.dll",
+        "tk86.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_uuid.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "RPCRT4.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_wmi.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "ole32.dll",
+        "OLEAUT32.dll",
+        "PROPSYS.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_xxtestfuzz.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_zoneinfo.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\_zstd.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libzstd.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\array.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\binascii.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libz-1.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\cmath.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\math.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\mmap.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\pyexpat.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "libexpat-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\select.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\unicodedata.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\winsound.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "USER32.dll",
+        "WINMM.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\xxlimited.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\xxlimited_35.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\xxsubtype.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\lib-dynload\\zlib.cp314-mingw_x86_64_ucrt_gnu.pyd",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "libpython3.14.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libz-1.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\venv\\scripts\\nt\\venvlauncher.exe",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "VERSION.dll"
+      ]
+    },
+    {
+      "path": "lib\\python3.14\\venv\\scripts\\nt\\venvwlauncher.exe",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "USER32.dll",
+        "VERSION.dll"
+      ]
+    },
+    {
+      "path": "libbrotlicommon.dll",
+      "package": "mingw-w64-ucrt-x86_64-brotli",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libbrotlidec.dll",
+      "package": "mingw-w64-ucrt-x86_64-brotli",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libbrotlicommon.dll"
+      ]
+    },
+    {
+      "path": "libbz2-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-bzip2",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libcrypto-4-x64.dll",
+      "package": "mingw-w64-ucrt-x86_64-openssl",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "USER32.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "libdouble-conversion.dll",
+      "package": "mingw-w64-ucrt-x86_64-double-conversion",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libexpat-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-expat",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libffi-8.dll",
+      "package": "mingw-w64-ucrt-x86_64-libffi",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libfreetype-6.dll",
+      "package": "mingw-w64-ucrt-x86_64-freetype",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libbrotlidec.dll",
+        "libbz2-1.dll",
+        "libharfbuzz-0.dll",
+        "libpng16-16.dll",
+        "zlib1.dll"
+      ]
+    },
+    {
+      "path": "libgcc_s_seh-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-libgcc",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libwinpthread-1.dll"
+      ]
+    },
+    {
+      "path": "libglib-2.0-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-glib2",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "libintl-8.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "ole32.dll",
+        "SHELL32.dll",
+        "USER32.dll",
+        "WS2_32.dll",
+        "libpcre2-8-0.dll"
+      ]
+    },
+    {
+      "path": "libglibmm-2.4-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-glibmm",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libwinpthread-1.dll",
+        "libstdc++-6.dll",
+        "libglib-2.0-0.dll",
+        "libgmodule-2.0-0.dll",
+        "libgobject-2.0-0.dll",
+        "libsigc-2.0-0.dll"
+      ]
+    },
+    {
+      "path": "libgmodule-2.0-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-glib2",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libglib-2.0-0.dll"
+      ]
+    },
+    {
+      "path": "libgobject-2.0-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-glib2",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libffi-8.dll",
+        "libglib-2.0-0.dll"
+      ]
+    },
+    {
+      "path": "libgraphite2.dll",
+      "package": "mingw-w64-ucrt-x86_64-graphite2",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libharfbuzz-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-harfbuzz",
+      "manualSource": null,
+      "imports": [
+        "DWrite.dll",
+        "libgcc_s_seh-1.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "RPCRT4.dll",
+        "USER32.dll",
+        "USP10.dll",
+        "libfreetype-6.dll",
+        "libglib-2.0-0.dll",
+        "libgraphite2.dll"
+      ]
+    },
+    {
+      "path": "libiconv-2.dll",
+      "package": "mingw-w64-ucrt-x86_64-libiconv",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libicudt79.dll",
+      "package": "mingw-w64-ucrt-x86_64-icu",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libicuin79.dll",
+      "package": "mingw-w64-ucrt-x86_64-icu",
+      "manualSource": null,
+      "imports": [
+        "libicuuc79.dll",
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libicuuc79.dll",
+      "package": "mingw-w64-ucrt-x86_64-icu",
+      "manualSource": null,
+      "imports": [
+        "libicudt79.dll",
+        "ADVAPI32.dll",
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libwinpthread-1.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libintl-8.dll",
+      "package": "mingw-w64-ucrt-x86_64-gettext-runtime",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "libiconv-2.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libjpeg-8.dll",
+      "package": "mingw-w64-ucrt-x86_64-libjpeg-turbo",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "liblzma-5.dll",
+      "package": "mingw-w64-ucrt-x86_64-xz",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libmd4c.dll",
+      "package": "mingw-w64-ucrt-x86_64-md4c",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libmpdec-4.dll",
+      "package": "mingw-w64-ucrt-x86_64-mpdecimal",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libncursesw6.dll",
+      "package": "mingw-w64-ucrt-x86_64-ncurses",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libwinpthread-1.dll",
+        "USER32.dll"
+      ]
+    },
+    {
+      "path": "libpanelw6.dll",
+      "package": "mingw-w64-ucrt-x86_64-ncurses",
+      "manualSource": null,
+      "imports": [
+        "libncursesw6.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libpcre2-16-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-pcre2",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libpcre2-8-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-pcre2",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libpng16-16.dll",
+      "package": "mingw-w64-ucrt-x86_64-libpng",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "zlib1.dll"
+      ]
+    },
+    {
+      "path": "libpython3.14.dll",
+      "package": "mingw-w64-ucrt-x86_64-python",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "api-ms-win-core-path-l1-1-0.dll",
+        "VERSION.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "libserialport-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-libserialport",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "SETUPAPI.dll"
+      ]
+    },
+    {
+      "path": "libsigc-2.0-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-libsigc++",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libsigrok-4.dll",
+      "package": null,
+      "manualSource": "libsigrok",
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "libglib-2.0-0.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libserialport-0.dll",
+        "WS2_32.dll",
+        "libz-1.dll",
+        "libzip.dll"
+      ]
+    },
+    {
+      "path": "libsigrokcxx-4.dll",
+      "package": null,
+      "manualSource": "libsigrok",
+      "imports": [
+        "libsigrok-4.dll",
+        "libgcc_s_seh-1.dll",
+        "libglib-2.0-0.dll",
+        "libglibmm-2.4-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "libsigrokdecode-4.dll",
+      "package": null,
+      "manualSource": "libsigrokdecode",
+      "imports": [
+        "libglib-2.0-0.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libpython3.14.dll"
+      ]
+    },
+    {
+      "path": "libsqlite3-0.dll",
+      "package": "mingw-w64-ucrt-x86_64-sqlite",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libssl-4-x64.dll",
+      "package": "mingw-w64-ucrt-x86_64-openssl",
+      "manualSource": null,
+      "imports": [
+        "libcrypto-4-x64.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "WS2_32.dll"
+      ]
+    },
+    {
+      "path": "libstdc++-6.dll",
+      "package": "mingw-w64-ucrt-x86_64-libstdc++",
+      "manualSource": null,
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libwinpthread-1.dll"
+      ]
+    },
+    {
+      "path": "libwinpthread-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-libwinpthread",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "api-ms-win-core-synch-l1-2-0.dll"
+      ]
+    },
+    {
+      "path": "libz-1.dll",
+      "package": "mingw-w64-ucrt-x86_64-zlib",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "libzip.dll",
+      "package": "mingw-w64-ucrt-x86_64-libzip",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libbz2-1.dll",
+        "liblzma-5.dll",
+        "zlib1.dll",
+        "libzstd.dll"
+      ]
+    },
+    {
+      "path": "libzstd.dll",
+      "package": "mingw-w64-ucrt-x86_64-zstd",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "platforms\\qoffscreen.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "libfreetype-6.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "platforms\\qwindows.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "dwmapi.dll",
+        "libfreetype-6.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ole32.dll",
+        "OLEAUT32.dll",
+        "SHELL32.dll",
+        "libstdc++-6.dll",
+        "USER32.dll",
+        "WINMM.dll",
+        "WTSAPI32.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "pulseview.exe",
+      "package": null,
+      "manualSource": "pulseview",
+      "imports": [
+        "libgcc_s_seh-1.dll",
+        "libglib-2.0-0.dll",
+        "libglibmm-2.4-1.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libwinpthread-1.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll",
+        "libsigrok-4.dll",
+        "libsigrokcxx-4.dll",
+        "libsigrokdecode-4.dll",
+        "libstdc++-6.dll"
+      ]
+    },
+    {
+      "path": "Qt5Core.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "libdouble-conversion.dll",
+        "libgcc_s_seh-1.dll",
+        "libicuin79.dll",
+        "libicuuc79.dll",
+        "KERNEL32.dll",
+        "MPR.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "NETAPI32.dll",
+        "ole32.dll",
+        "libpcre2-16-0.dll",
+        "libwinpthread-1.dll",
+        "SHELL32.dll",
+        "libstdc++-6.dll",
+        "USER32.dll",
+        "USERENV.dll",
+        "VERSION.dll",
+        "WINMM.dll",
+        "WS2_32.dll",
+        "libz-1.dll",
+        "libzstd.dll"
+      ]
+    },
+    {
+      "path": "Qt5Gui.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "d3d11.dll",
+        "dxgi.dll",
+        "libgcc_s_seh-1.dll",
+        "GDI32.dll",
+        "libharfbuzz-0.dll",
+        "KERNEL32.dll",
+        "libmd4c.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ole32.dll",
+        "libpng16-16.dll",
+        "libwinpthread-1.dll",
+        "libstdc++-6.dll",
+        "USER32.dll",
+        "libz-1.dll",
+        "Qt5Core.dll"
+      ]
+    },
+    {
+      "path": "Qt5Svg.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-svg",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "zlib1.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll"
+      ]
+    },
+    {
+      "path": "Qt5Widgets.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "dwmapi.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ole32.dll",
+        "SHELL32.dll",
+        "libstdc++-6.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll"
+      ]
+    },
+    {
+      "path": "styles\\qwindowsvistastyle.dll",
+      "package": "mingw-w64-ucrt-x86_64-qt5-base",
+      "manualSource": null,
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libstdc++-6.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll"
+      ]
+    },
+    {
+      "path": "tcl86.dll",
+      "package": "mingw-w64-ucrt-x86_64-tcl",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "NETAPI32.dll",
+        "USER32.dll",
+        "USERENV.dll",
+        "WS2_32.dll",
+        "zlib1.dll"
+      ]
+    },
+    {
+      "path": "tk86.dll",
+      "package": "mingw-w64-ucrt-x86_64-tk",
+      "manualSource": null,
+      "imports": [
+        "ADVAPI32.dll",
+        "COMCTL32.dll",
+        "comdlg32.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "ole32.dll",
+        "OLEAUT32.dll",
+        "SHELL32.dll",
+        "USER32.dll"
+      ]
+    },
+    {
+      "path": "zlib1.dll",
+      "package": "mingw-w64-ucrt-x86_64-zlib",
+      "manualSource": null,
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    }
+  ],
+  "hostSystemImports": [
+    "ADVAPI32.dll",
+    "COMCTL32.dll",
+    "CRYPT32.dll",
+    "DWrite.dll",
+    "GDI32.dll",
+    "IMM32.dll",
+    "IPHLPAPI.DLL",
+    "KERNEL32.dll",
+    "MPR.dll",
+    "NETAPI32.dll",
+    "OLEAUT32.dll",
+    "PROPSYS.dll",
+    "RPCRT4.dll",
+    "SETUPAPI.dll",
+    "SHELL32.dll",
+    "USER32.dll",
+    "USERENV.dll",
+    "USP10.dll",
+    "UxTheme.dll",
+    "VERSION.dll",
+    "WINMM.dll",
+    "WS2_32.dll",
+    "WTSAPI32.dll",
+    "api-ms-win-core-path-l1-1-0.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "api-ms-win-crt-conio-l1-1-0.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-process-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-time-l1-1-0.dll",
+    "api-ms-win-crt-utility-l1-1-0.dll",
+    "bcrypt.dll",
+    "comdlg32.dll",
+    "d3d11.dll",
+    "dwmapi.dll",
+    "dxgi.dll",
+    "ole32.dll"
+  ],
+  "packages": [
+    {
+      "name": "mingw-w64-ucrt-x86_64-brotli",
+      "version": "1.2.1-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\brotli\\LICENSE",
+          "sha256": "3D180008E36922A4E8DAEC11C34C7AF264FED5962D07924AEA928C38E8663C94"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-brotli-1.2.1-2-any.pkg.tar.zst",
+          "sha256": "BBB3902C8D814BB32E8DEE71859EC8742F74ED94EF3E8D2DA23518CAF329E168"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-bzip2",
+      "version": "1.0.8-4",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\bzip2\\LICENSE",
+          "sha256": "C6DBBF828498BE844A89EAA3B84ADBAB3199E342EB5CB2ED2F0D4BA7EC0F38A3"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst",
+          "sha256": "F03A2174034DDD2D96CECD34F617C5F8E2EF86C812B8D2BB3B8875257F2C8BFA"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-double-conversion",
+      "version": "3.4.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\double-conversion\\LICENSE",
+          "sha256": "4AF93C12062C58058378DE2397DC1C92BBFF9DDFB1D583A01C84127557CE97CA"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-double-conversion-3.4.0-1-any.pkg.tar.zst",
+          "sha256": "B3ABC4326BC695FE97CF29389513BADF65A1AC3DC2841C71A1340EDD483AF17C"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-expat",
+      "version": "2.11.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\expat\\COPYING",
+          "sha256": "31B15DE82AA19A845156169A17A5488BF597E561B2C318D159ED583139B25E87"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst",
+          "sha256": "7BDBB4069FA5540252E03DD91E4914278D1F3735514DA7ADF45396FBA071E7A7"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-freetype",
+      "version": "2.15.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\freetype\\FTL.TXT",
+          "sha256": "5A5EE54C5001BBAD1CDC1A57CC3DD4C42199B2DA09D39C7EE41FAB002D02967F"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\freetype\\GPLv2.TXT",
+          "sha256": "C4120C6752C910C299E3BD9CB3A46FF262C268303CA2069B61F92F10A5656C18"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-freetype-2.15.0-1-any.pkg.tar.zst",
+          "sha256": "A9A691F71D1A553099C54CA666E611ABFB2B4FF08DAE24F2A5AF72E22A7E5FEB"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-gettext-runtime",
+      "version": "1.0-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\gettext-runtime\\COPYING",
+          "sha256": "7EF2CDFE58E0C0460657B6598B49AF29D4E03C1E41CBAF0E1DA1EB8AD74B95D0"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\gettext-runtime\\intl\\COPYING.LIB",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\gettext-runtime\\libasprintf\\COPYING",
+          "sha256": "03133ADDAE5B99A6148C538300E6D97074453089BE1423B741BD081F18E2B298"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\gettext-runtime\\libasprintf\\COPYING.LIB",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-gettext-runtime-1.0-2-any.pkg.tar.zst",
+          "sha256": "9D52EC4E0105073E8926D23A4343A049749C7A266981CA103194951D2C49040B"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-glib2",
+      "version": "2.90.3-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\glib2\\COPYING",
+          "sha256": "FA6F36630BB1E0C571D34B2BBDF188D08495C9DBF58F28CAC112F303FC1F58FB"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-glib2-2.90.3-2-any.pkg.tar.zst",
+          "sha256": "414EF2DA91E960CA90D1D9EA3167EA57BB0135BFD174B3EDA414369D5DD26518"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-glibmm",
+      "version": "2.66.10-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\glibmm\\COPYING",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\glibmm\\COPYING.tools",
+          "sha256": "EDAEF632CBB643E4E7A221717A6C441A4C1A7C918E6E4D56DEBC3D8739B233F6"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-glibmm-2.66.10-1-any.pkg.tar.zst",
+          "sha256": "A51696554981949D0B3B8F023BC6CE5F7871CD2C54EBCDCD86F0E3681FF23159"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-graphite2",
+      "version": "1.3.15-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\graphite2\\COPYING",
+          "sha256": "2C272829FF23F182C8BF7EA12FEDEA69B0AE148663123ED5240C117CB129C9C1"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\graphite2\\LICENSE",
+          "sha256": "CAB46CD45ADBFEA4B1D0F14B033C70062C73074FA0B56532C2F351576DDF455E"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-graphite2-1.3.15-1-any.pkg.tar.zst",
+          "sha256": "34CA1F88BFF10EF182A6B1C8E5622D5029F13B05748E361AF13B552B422EA849"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-harfbuzz",
+      "version": "15.2.0-3",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\harfbuzz\\COPYING",
+          "sha256": "BA8F810F2455C2F08E2D56BB49B72F37FCF68F1F4FADE38977CFD7372050AD64"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-harfbuzz-15.2.0-3-any.pkg.tar.zst",
+          "sha256": "0D6A8F5154759E8F16C2AB7EC1B45905459D12A73A14DB3CCDF23E21B4A7117F"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-icu",
+      "version": "79.1-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\icu\\79.1\\LICENSE",
+          "sha256": "E09827667E0BB3C808B2A463548BA814A5E6249B67353234D70C8DFC2BCC417D"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-icu-79.1-1-any.pkg.tar.zst",
+          "sha256": "CAD5BD462C47590C20431D6D4925EA1B4708BE4F9FA491BAFD91DBF927CA12F4"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libffi",
+      "version": "3.8.3-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libffi\\LICENSE",
+          "sha256": "17B64DC60F3B6897A60F971E288B973F655C2EDCDF08B25F3C3DD5549857881C"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libffi-3.8.3-1-any.pkg.tar.zst",
+          "sha256": "B34142533D04A900377450AFD19F634A520CB2BD22D44AB42BDD6DE4C35191F5"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libgcc",
+      "version": "16.2.0-9",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libgcc\\COPYING.RUNTIME",
+          "sha256": "9D6B43CE4D8DE0C878BF16B54D8E7A10D9BD42B75178153E3AF6A815BDC90F74"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libgcc\\COPYING3",
+          "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libgcc-16.2.0-9-any.pkg.tar.zst",
+          "sha256": "26166B44C58F27B1425F58EF7D774DDE170716CF1B2E4EFD37E827A96E6FE8C7"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libiconv",
+      "version": "1.19.1-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libiconv\\COPYING",
+          "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libiconv\\COPYING.LIB",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libiconv\\README",
+          "sha256": "FF0400FFB0C3DACE1A64012F4125F292A3FEF58C5B8486C7F9BA0C01A0637F3C"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libiconv\\libcharset\\COPYING.LIB",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+          "sha256": "8A45DC317A285A036BDDD79E01505D67B79E44FF49FC3F6E7177A5EA98D098CF"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libjpeg-turbo",
+      "version": "3.2.2-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\libjpeg-turbo\\LICENSE.md",
+          "sha256": "BA6BCEEBCBA0FDD35488477C2CCA8C4632CE82C74DBFBC87D886CE6FC4433579"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libjpeg-turbo\\LICENSE.md",
+          "sha256": "BA6BCEEBCBA0FDD35488477C2CCA8C4632CE82C74DBFBC87D886CE6FC4433579"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libjpeg-turbo\\README.ijg",
+          "sha256": "357A81DA5557C265BEE5306722CA22836CE79B1E0A6486C58023873FA6CE7233"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libjpeg-turbo\\README.md",
+          "sha256": "E1E42B12D37AB9B55AC574FD418018817478E6AB86A8133BC6D4C8DB3C5BB6E2"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libjpeg-turbo\\simd\\jsimdext.inc",
+          "sha256": "68C5D236785EDF75344CEBE8B9BEC36568BD35C96EB72CC67FFECD66C17DBD74"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libjpeg-turbo-3.2.2-1-any.pkg.tar.zst",
+          "sha256": "9506260AB33FE5DCEE87AE6832D8308F5978863CA968A2FDC6F8C5CEEC434953"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libpng",
+      "version": "1.6.59-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libpng\\LICENSE",
+          "sha256": "BDB0A645EA18C60507D0368379B1AC5474B92255FCC2D115E07486A7672BA526"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libpng-1.6.59-2-any.pkg.tar.zst",
+          "sha256": "6CC296F5029220E1A226C4BC50294212B20AB8FCABEB00B5A002667F4A882EDC"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libserialport",
+      "version": "0.1.2-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libserialport\\COPYING",
+          "sha256": "DA7EABB7BAFDF7D3AE5E9F223AA5BDC1EECE45AC569DC21B3B037520B4464768"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libserialport-0.1.2-1-any.pkg.tar.zst",
+          "sha256": "20413EA0B338CDAB5DAD13CA46A23590BD6A3762CDEF0BEE007F3ABCC48BEFA4"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libsigc++",
+      "version": "2.12.2-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libsigc++\\COPYING",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libsigc++-2.12.2-1-any.pkg.tar.zst",
+          "sha256": "1D98E6609C2B700BF83F7EA447F4EB9F3BEA279E9FC217BAC5AC12C371A13D33"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libstdc++",
+      "version": "16.2.0-9",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libstdc++\\COPYING.RUNTIME",
+          "sha256": "9D6B43CE4D8DE0C878BF16B54D8E7A10D9BD42B75178153E3AF6A815BDC90F74"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libstdc++\\COPYING3",
+          "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libstdc++-16.2.0-9-any.pkg.tar.zst",
+          "sha256": "A5F84E7EF4C3509D92ECE3600C8BEA4330A4D49CA85050391E51D24205C21005"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libwinpthread",
+      "version": "14.0.0.r777.g38da246f8-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libwinpthread\\COPYING",
+          "sha256": "63263614CDD29F2F93CBA85E992F041B31F9FC7B4033692F31269489A8A1B177"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+          "sha256": "521FF237E112E56378D0A29457E88DABDCCC1D8D1718D26CD813AB22E25EA875"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libzip",
+      "version": "1.12.1-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\libzip\\LICENSE",
+          "sha256": "84A3444C82344FE8E6E13E5745A3E74DC13ABD714D307AA0EB41AE26E51F9AE7"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-libzip-1.12.1-1-any.pkg.tar.zst",
+          "sha256": "77FD59F31BEB00BD7871A387BD0610C863D3C6CF9505344B4A6CD90E7521063E"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-md4c",
+      "version": "0.6.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\md4c\\LICENSE.md",
+          "sha256": "E547C9A66C120B19F9838A1F7C2F51137F5C71BA27B70C3611B673F2CDB4E02E"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-md4c-0.6.0-1-any.pkg.tar.zst",
+          "sha256": "A8E5AA7B84BA26047DAD56301E821FB4EFBED4CED9FCE83CD86377A175172476"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-mpdecimal",
+      "version": "4.0.1-3",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\mpdecimal\\COPYRIGHT.txt",
+          "sha256": "8D99282E76B6DE2247323D6FE7CC45700872B9B761F9A644BA8DB7C15A984C49"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\mpdecimal\\LICENSE",
+          "sha256": "DBA079E24A0286052F9F36A5E0B4F6CC95BC83ADA657EB26BEF8C0B6473F6512"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-mpdecimal-4.0.1-3-any.pkg.tar.zst",
+          "sha256": "ABF25C3869BA5E5BC3B69FDEB6CD49B060FC1A64D0D2DE10918ADEAE9630A68D"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-ncurses",
+      "version": "6.6-5",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\ncurses\\LICENSE",
+          "sha256": "708999F95527E1FFA670C6FCE288C6C600CB477DD04AFCC1171422B3DD4EE226"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-ncurses-6.6-5-any.pkg.tar.zst",
+          "sha256": "1B06207BDD4FB14F9D227775D29527FFC06BB75D7457A4796E00C6480677C432"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-openssl",
+      "version": "4.1.1-3",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\openssl\\LICENSE",
+          "sha256": "7D5450CB2D142651B8AFA315B5F238EFC805DAD827D91BA367D8516BC9D49E7A"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-openssl-4.1.1-3-any.pkg.tar.zst",
+          "sha256": "1359CA71BB15CABD8104A0421EAF88AF72E3FBAEC56C8789FCB28678908E9A12"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-pcre2",
+      "version": "10.50-2",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\pcre2\\LICENSE.md",
+          "sha256": "197D8A73FFEE0D6B09ADBA2F9C677B5F5AEDE24EDF89258A68E48248D010D811"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-pcre2-10.50-2-any.pkg.tar.zst",
+          "sha256": "27D024DDB232D43F899F7F0E858A27606D4948B97B206D9CD1046B0BFFC3E9C2"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-python",
+      "version": "3.14.11-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\lib\\python3.14\\LICENSE.txt",
+          "sha256": "B0E25A78CFFB43F4D92DE8B61CCFA1F1F98ECBC22330B54B5251E7B6BA010231"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\python3.14\\LICENSE",
+          "sha256": "B0E25A78CFFB43F4D92DE8B61CCFA1F1F98ECBC22330B54B5251E7B6BA010231"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-python-3.14.11-1-any.pkg.tar.zst",
+          "sha256": "3C41029E2900EC9336025B83D4FBE6BDDDF94E84079EDB11BB04D4369711CA43"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-qt5-base",
+      "version": "5.15.19+kde+r96-4",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.FDL",
+          "sha256": "ED8742A95CB9DB653A09B050E27CCFF5E67BA69C14AA2C3137F2A4E1892F6C0D"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.GPL2",
+          "sha256": "8177F97513213526DF2CF6184D8FF986C675AFB514D4E68A404010521B880643"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.GPL3",
+          "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.GPL3-EXCEPT",
+          "sha256": "0DBE024961F6AB5C52689CBD036C977975D0D0F6A67FF97762D96CB819DD5652"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.LGPL3",
+          "sha256": "DA7EABB7BAFDF7D3AE5E9F223AA5BDC1EECE45AC569DC21B3B037520B4464768"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.LGPLv3",
+          "sha256": "88EC689407CF2DF9B2EB5C45952564D51CE73C129A3BDFFB15C0D2D161AD7558"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-base\\LICENSE.QT-LICENSE-AGREEMENT",
+          "sha256": "CDEDB2EB6E7C4EA8D41DA6DC17120607CC88A40AB1F8A5A6C34497B703C90336"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-qt5-base-5.15.19+kde+r96-4-any.pkg.tar.zst",
+          "sha256": "5D6CE0BC1D3ACD9A13277BC96EE2F5687FD1373B75F8C01E15CDF26F000D91AC"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-qt5-svg",
+      "version": "5.15.19+kde+r5-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.FDL",
+          "sha256": "ED8742A95CB9DB653A09B050E27CCFF5E67BA69C14AA2C3137F2A4E1892F6C0D"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.GPL2",
+          "sha256": "8177F97513213526DF2CF6184D8FF986C675AFB514D4E68A404010521B880643"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.GPL3",
+          "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.GPL3-EXCEPT",
+          "sha256": "0DBE024961F6AB5C52689CBD036C977975D0D0F6A67FF97762D96CB819DD5652"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.GPLv3",
+          "sha256": "245248009FD0AF1725D183248380E476C1283383909358A13686606352BF2A17"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.LGPL3",
+          "sha256": "DA7EABB7BAFDF7D3AE5E9F223AA5BDC1EECE45AC569DC21B3B037520B4464768"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.LGPLv21",
+          "sha256": "1996A36160B2158C2BE264D2DDFA6148EBE0F1ECECFF55ACA8D754A1DDCC7BB8"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\qt5-svg\\LICENSE.LGPLv3",
+          "sha256": "5CEB37D1C7C1D92878B82AF3C0FD5558087F3D5A08A3A4D43850BAD4AD265A52"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-qt5-svg-5.15.19+kde+r5-1-any.pkg.tar.zst",
+          "sha256": "6B05834EA794DCACC81CBA061B82288A299E5F813AE2B306F09B720D3C716C06"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-sqlite",
+      "version": "3.55.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\sqlite\\LICENSE",
+          "sha256": "0B76663A90E034F3D7F2AF5BFADA4CEDEC5EBC275361899ECCC5C18E6F01FF1F"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-sqlite-3.55.0-1-any.pkg.tar.zst",
+          "sha256": "AC1A654AE3960C515BDE4D9C474422847436DD13F09710E521BFFB39BAE27423"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-tcl",
+      "version": "8.6.18-1",
+      "installedLicenseFiles": [],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-tcl-8.6.18-1-any.pkg.tar.zst",
+          "sha256": "0C3A50EA5BE8C5190E58A1FDC46C09F8113AD1B855745875646B7A78A02215DF"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-tk",
+      "version": "8.6.18-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\lib\\tk8.6\\demos\\license.terms",
+          "sha256": "2CDE822B93CA16AE535C954B7DFE658B4AD10DF2A193628D1B358F1765E8B198"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-tk-8.6.18-1-any.pkg.tar.zst",
+          "sha256": "BFA011886032962833DDC93AE9B508798EC56625B9093CC6D0FF5C95507C79C6"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-xz",
+      "version": "5.8.5-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\xz\\COPYING",
+          "sha256": "616A3AD264CE29B8F1CB97E53037B139D406899CA8D1F799651E17BFA09830B8"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\xz\\COPYING.0BSD",
+          "sha256": "0B01625D853911CD0E2E088DCFB743261034A091BB379246CB25A14CC4C74BF1"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\xz\\COPYING.GPLv2",
+          "sha256": "EDAEF632CBB643E4E7A221717A6C441A4C1A7C918E6E4D56DEBC3D8739B233F6"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\xz\\COPYING",
+          "sha256": "616A3AD264CE29B8F1CB97E53037B139D406899CA8D1F799651E17BFA09830B8"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\xz\\COPYING.0BSD",
+          "sha256": "0B01625D853911CD0E2E088DCFB743261034A091BB379246CB25A14CC4C74BF1"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\xz\\COPYING.GPLv2",
+          "sha256": "EDAEF632CBB643E4E7A221717A6C441A4C1A7C918E6E4D56DEBC3D8739B233F6"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\xz\\COPYING.GPLv3",
+          "sha256": "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\xz\\COPYING.LGPLv2.1",
+          "sha256": "20E50FE7AAE3E56378EBF0417D9DE904F55A0E61E4DF315333E632A4D3555D95"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-xz-5.8.5-1-any.pkg.tar.zst",
+          "sha256": "7E4C5483916E2E8419C0804A570DDC1CF1E437F4EC88E245D8C4EBAD8E30102D"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-zlib",
+      "version": "1.4-3",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\zlib\\zlib1-dll\\LICENSE",
+          "sha256": "E32FF4E00D9D94930537635291DA39E7E612703334BF6FDE8C7F1686FE8A45A2"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\doc\\zlib\\zlib\\LICENSE",
+          "sha256": "E32FF4E00D9D94930537635291DA39E7E612703334BF6FDE8C7F1686FE8A45A2"
+        },
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\zlib\\LICENSE",
+          "sha256": "E32FF4E00D9D94930537635291DA39E7E612703334BF6FDE8C7F1686FE8A45A2"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-zlib-1.4-3-any.pkg.tar.zst",
+          "sha256": "6FDF77245CF360CB487E5494178092FC6108FDC6271F8C058AF84CF679BE9356"
+        }
+      ]
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-zstd",
+      "version": "1.6.0-1",
+      "installedLicenseFiles": [
+        {
+          "path": "C:\\msys64\\ucrt64\\share\\licenses\\zstd\\LICENSE",
+          "sha256": "7055266497633C9025B777C78EB7235AF13922117480ED5C674677ADC381C9D8"
+        }
+      ],
+      "cachedBinaryArchives": [
+        {
+          "path": "C:\\msys64\\var\\cache\\pacman\\pkg\\mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+          "sha256": "D3595D9EA9F2F8DC40C497C7386A4A666479833D9B46CC3A4EA8B70CF524E0E5"
+        }
+      ]
+    }
+  ],
+  "sourceEvidence": {
+    "pulseview": {
+      "commit": "af02198741b4e57c9f9b796bd5e6c0f2ae9f2f2b",
+      "licenseFile": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\pulseview\\COPYING",
+      "licenseSha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "trackedChanges": []
+    },
+    "libsigrok": {
+      "commit": "0bc2487778e660f4d3116729b6f4aee2b1996bb0",
+      "licenseFile": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\sources\\libsigrok\\COPYING",
+      "licenseSha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "trackedChanges": [
+        "src/hardware/raspberrypi-pico/protocol.c"
+      ]
+    },
+    "libsigrokdecode": {
+      "commit": "71f451443029322d57376214c330b518efd84f88",
+      "licenseFile": "D:\\SBOX\\WORK\\aaaPROJ\\projects\\pico-scope-desktop\\build\\sources\\libsigrokdecode\\COPYING",
+      "licenseSha256": "0B383D5A63DA644F628D99C33976EA6487ED89AAA59F0B3257992DEAC1171E6B",
+      "trackedChanges": []
+    }
+  },
+  "managedFixVerified": true,
+  "nonemptyDestinationRejected": true,
+  "sourceLicenseEvidence": "COPYING files contain GPLv3. Representative PulseView main.cpp and libsigrokdecode header permit GPLv2-or-later; Pico driver protocol.c permits GPLv3-or-later. Preserve per-file notices and review the complete distribution; this is not legal certification.",
+  "redistributionGaps": [
+    "Fresh-machine runtime validation remains pending; static PE import closure on this Windows host does not cover all dynamic/runtime behavior.",
+    "Fresh stages contain no dedicated upstream/package licence bundle; installed licence texts and hashes are inventoried but not shipped.",
+    "No complete corresponding-source distribution is assembled for frontend, modified libsigrok, decoding or bundled third-party dependencies.",
+    "Integration repository has no top-level licence declaration; do not assign one without owner approval.",
+    "Staging is repeatable from this installed UCRT64 environment, not a fresh-machine or bit-reproducible source build. Cached binary package archives are inventoried where present, but the deployment script does not restore a locked archive set.",
+    "The live development stage contains generated .pvs/Python cache files outside its manifest. They are not part of the fresh staging outputs."
+  ],
+  "limits": "Development-runtime staging and gap inventory only; not redistribution-ready or release approval. No acquisition, GUI restart, firmware change, upload, build, package update, install, commit or push. Step15 not started."
+}
