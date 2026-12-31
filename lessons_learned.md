@@ -78,3 +78,70 @@ decision.
 
 No higher-resolution firmware change or new performance acceptance is recorded
 by this lesson.
+
+## 2026-12-31: Use a clear hardware and desktop verification workflow
+
+The assistant used an unsuitable metadata reader, did not confirm a successful
+desktop launch and gave confusing power-stage instructions. These were
+assistant execution mistakes. At the earlier step3 pause, the 12-bit firmware
+was flashed and its metadata verified, but no capture had been performed and
+two-channel 200 kS/s operation remained untested. The later saved capture and
+finite hardware result are recorded in
+[12-bit step3](README.md#12-bit-step3-finite-dual-channel-hardware-capture).
+
+### Verify framing and keep acceptance gates separate
+
+- Pico metadata commands are newline-terminated, but their replies are not.
+  Verify protocol framing before selecting a reader; use exact-byte reads for
+  the known identification and scale replies rather than `ReadLine`.
+- Successful flashing and metadata checks do not establish acquisition
+  performance. Require a saved, validated capture before accepting the
+  requested channel count, sample rate and sample count.
+
+### Establish one hardware and desktop workflow
+
+- For the existing safe three-wire setup, power Pico first, then XIAO.
+  Disconnect XIAO first, then Pico. Disconnect both boards before changing
+  wiring; do not connect their power pins together.
+- Verify the actual connected devices before serial access. Use one supported
+  desktop launch route and confirm a real PulseView window before reporting
+  launch success. A completed launcher action or a headless version check is
+  not proof of GUI readiness.
+
+### Improve execution and reporting discipline
+
+- Reuse recorded approvals when scope is unchanged, while respecting a later
+  pause and native permission requirements. Ask again only for a changed scope
+  or genuinely necessary readiness confirmation.
+- Answer simple questions briefly and keep diagnostic work bounded. Measure
+  response and tool timings before attributing delays; an observed gap before
+  a reply does not by itself distinguish model processing from service queueing.
+- Explicitly own assistant execution mistakes, report incomplete gates honestly
+  and resume from verified results rather than repeating completed work.
+
+### Computer-use failures: separate usage corrections from engine faults
+
+- Foreground keyboard delivery failed with `no_viable_candidate` and
+  `foreground activation preflight could not be verified`. Opening the
+  sample-count selector, scrolling its list and clicking the visible
+  `2 M samples` row succeeded; the displayed value was independently verified.
+  Prefer this background-safe route over repeated per-key focus transitions.
+- Discover owned windows using the grouped app inventory, then bind the actual
+  popup. Main-window accessibility observations omitted the open channel popup
+  and the capture-error dialog; reading those windows directly succeeded.
+- Native `Save File` accessibility reads stalled even at minimal tree depth.
+  The user could save the existing capture manually. This remains an unresolved
+  engine/application accessibility interaction, not a verified firmware fault.
+  Do not repeatedly invoke Save after an uncertain result: first discover
+  whether the dialog already opened.
+- The restricted JavaScript runtime rejects `new Date()` without arguments.
+  That was an assistant API-usage error, corrected by using the supported
+  `Date.now()` for action timestamps; it is separate from native UI failures.
+- A successful workflow alternative is not proof that the underlying engine
+  has been fixed. The installed preview plugin contains compiled binaries, not
+  editable engine implementation. No confirmed engine repair was identified;
+  do not patch binaries, bypass safeguards or claim an unverified update fixes
+  these failures.
+- Keep acquisition errors separate from automation errors. The single step4
+  Run attempt reported `Capture failed generic/unspecified error`; retained
+  step3 traces must not be presented as a successful new streaming capture.

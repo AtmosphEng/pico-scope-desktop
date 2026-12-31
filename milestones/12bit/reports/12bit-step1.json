@@ -1,0 +1,87 @@
+{
+  "step": "12bit-step1",
+  "result": "GO: compile and host regression validation only",
+  "started_at": "2026-12-30T21:38:52+08:00",
+  "validation_completed_at": "2026-12-30T22:03:00+08:00",
+  "firmware_base_commit": "9b7d1442be236d38c87959eb1475ce17a6e2cdd9",
+  "source_state": "Uncommitted guarded 7/12-bit changes; 7bits tags unchanged",
+  "target": {
+    "board": "pico",
+    "platform": "rp2040",
+    "pin_mode": 0,
+    "analogue_channels_supported": 3,
+    "future_hardware_test_channels": 2,
+    "future_requested_samples_per_second_per_channel": 200000
+  },
+  "toolchain": {
+    "sdk_path": "C:\\Users\\localuser\\.pico-sdk\\sdk\\2.1.0",
+    "sdk_version": "2.1.0",
+    "sdk_commit": "95ea6acad131124694cda1c162c52cd30e0aece0",
+    "tinyusb_commit": "5217cee5de4cd555018da90f9f1bcc87fb1c1d3a",
+    "compiler_path": "C:\\Users\\localuser\\.pico-sdk\\toolchain\\13_3_Rel1\\arm-gnu-toolchain-13.3.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe",
+    "compiler_distribution": "Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)",
+    "compiler_version": "13.3.1 20240614",
+    "compiler_target": "arm-none-eabi",
+    "cmake_path": "C:\\msys64\\ucrt64\\bin\\cmake.exe",
+    "cmake_version": "4.5.2",
+    "ninja_path": "C:\\msys64\\ucrt64\\bin\\ninja.exe",
+    "ninja_version": "1.13.2",
+    "native_regression_compiler_path": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+    "native_regression_compiler_version": "16.2.0",
+    "native_regression_compiler_target": "x86_64-w64-mingw32"
+  },
+  "build_options": {
+    "SIGROK_ADC_BITS_default": 7,
+    "SIGROK_ADC_BITS_validated": [7, 12],
+    "SIGROK_PICO_MODE_default": 2,
+    "SIGROK_PICO_MODE_validated": 0,
+    "CMAKE_BUILD_TYPE": "Release",
+    "PICO_NO_PICOTOOL": 1
+  },
+  "outputs": [
+    {
+      "path": "build\\pico-7bit\\pico_sdk_sigrok.elf",
+      "size_bytes": 842876,
+      "sha256": "BFE918469F90D4867543A4026B429E9EE7E2F0654EBF6B447EE361A69E9132BB"
+    },
+    {
+      "path": "build\\pico-7bit\\pico_sdk_sigrok.bin",
+      "size_bytes": 69412,
+      "sha256": "49EB7D6A1942C5541E004A64F89B43E6E54584F6B3B9890B85264064A24541ED"
+    },
+    {
+      "path": "build\\pico-12bit\\pico_sdk_sigrok.elf",
+      "size_bytes": 842908,
+      "sha256": "33118C8C4383634610C7157AB4F26F5160484CB37B324164040D6A7BDA5B5369"
+    },
+    {
+      "path": "build\\pico-12bit\\pico_sdk_sigrok.bin",
+      "size_bytes": 69404,
+      "sha256": "5FF4D9F3BF342CA2455A4467B8AD5E2768449D6464071C196E7E61B460FFE5BA"
+    }
+  ],
+  "source_sha256": {
+    "firmware\\pico_sdk_sigrok\\CMakeLists.txt": "C150BDDE5DB60A8F644804F1485B4BBBF10B48F2728F21D6AF55A541B795BB4A",
+    "firmware\\pico_sdk_sigrok\\sr_device.h": "49F34D1035BF1D06D73EF0226844EE1CE8FF714EE8002A332DC37D6693ED3C4B",
+    "firmware\\pico_sdk_sigrok\\sr_device.c": "D30AAAD479D1CD0D00C43522A9EA68F7124958B3EB422DC1EDEF751B31974867",
+    "firmware\\pico_sdk_sigrok\\pico_sdk_sigrok.c": "1B9629D61B2BB20C31273CE6D5602416617C1FE1F8450A691DF53FB26C17AE21",
+    "tests\\pico-analog.tests.py": "24A6D660780287E2975D292A454584FD912BC6E874187CD2188D49684C86D747"
+  },
+  "host_regressions": {
+    "analogue_sender_decoder_cases_passed": 6,
+    "invalid_cmake_configuration_cases_passed": 2,
+    "existing_managed_fix_and_ack_cases_passed": 6,
+    "existing_runner_cases_passed": 13,
+    "runner_command": "powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\\tests\\runner.tests.ps1",
+    "coverage": "Actual firmware sender and libsigrok decoder; every 12-bit code, legacy truncation, two/three-channel order, continuous mode, output-buffer boundaries and clipped final half-buffer"
+  },
+  "remaining_gates": [
+    "No firmware upload or hardware acquisition performed",
+    "No UF2 generated: verify a pinned picotool before enabling SDK UF2 processing",
+    "Two-channel 200 kS/s per-channel sustained acquisition is not yet validated",
+    "12-bit output codes do not establish 12-bit effective accuracy",
+    "XIAO DAC stimulus changes and waveform fidelity tests remain pending",
+    "Pico2 remains unbuilt and hardware-unverified",
+    "No new commits, tags or pushes"
+  ]
+}

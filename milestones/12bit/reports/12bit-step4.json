@@ -1,0 +1,88 @@
+{
+  "step": "12bit-step4",
+  "result": "NO-GO: requested 10-second stream not demonstrated",
+  "target": {"channels": ["A0", "A1"], "rate_hz_per_channel": 200000, "samples_per_channel": 2000000, "trigger": "none", "stimulus": "XIAO D10 square wave"},
+  "attempts": [
+    {"result": "Acquisition did not start", "log": ["serial-libsp: Write error (22): The device does not recognize the command.", "Serial drain failed (-1).", "ERROR: Channel enable fail", "Could not start raspberrypi-pico device COM66 acquisition."]},
+    {"result": "After device reselection, acquisition started but aborted", "log": ["Data stream aborts with cbyte 33 char ! rdidx 0 sbytes 0 cnt 108544", "Ending receive on abort", "Sending plus to stop device stream", "Acquisition took 1.51 s"]}
+  ],
+  "capture_status": "Save File dialog observed; no verified partial archive. Host byte count is not a validated saved sample count.",
+  "geometry_from_flashed_source": {
+    "rp2040_buffer_bytes": 220000,
+    "bytes_per_channel_pair": 4,
+    "allocation_chunk_bytes": 2048,
+    "usable_chunks_step4": 106,
+    "half_buffer_bytes": 108544,
+    "sample_pairs_per_half": 27136,
+    "half_buffer_fill_ms": 135.68,
+    "required_payload_bytes_per_second": 800000,
+    "halves_required_step4": 74,
+    "short_step3_overrun_check_masked": true,
+    "long_step4_overrun_check_masked": false
+  },
+  "interpretation": "The host counted exactly one DMA half of payload before the abort. A missed first buffer-reuse deadline is the leading explanation. The device can finish transmitting that half after the interrupt marks it aborted; receiving a full half does not prove it was transmitted on time or before overwrite.",
+  "marker_check": "Across all 4096 valid ADC codes, the first encoded byte is 128..255 and the second is 128..159. Neither can equal the observed ! (33), even at full scale. The host sent + after detecting !, not before.",
+  "offline_batch_check": {
+    "basis": "The serializer, send_half, DMA handler and TinyUSB CDC flush machine code in the archived ELF match the approved UF2 byte-for-byte. The serializer checks after each four-byte pair, writes at >=20 bytes and flushes the half's tail.",
+    "requested_stream_geometry": "73 full halves plus 19072 pairs in the last half, 8000000 wire bytes in total.",
+    "current_writer_calls_per_full_half": 5428,
+    "current_full_half_split": "5427 writes of 20 bytes and one of 4 bytes",
+    "candidate_64_byte_writer_calls_per_full_half": 1696,
+    "current_writer_calls_per_complete_capture": 400059,
+    "candidate_writer_calls_per_complete_capture": 125000,
+    "replay": "Offline only: recover nominal sample codes from the saved 20000-pair step3 archive, repeat 100 times, re-encode, split at DMA boundaries, and hash the ordered bytes at both application batch sizes. Both produced SHA-256 16f730be168a1637d4ac8df549686f7261866962cec58c7a516324d59c16729e. This tests byte grouping, not executed device performance or a new capture.",
+    "caveat": "Software writer calls are not USB packets. TinyUSB can send a short packet when the IN endpoint is available; when it is busy, flush returns without removing FIFO bytes, allowing later writes to coalesce. Actual packet sizes and time spent waiting were not measured.",
+    "scope_of_candidate": "The exact two-channel target divides evenly into 64-byte writes, so it cannot test tail handling by itself. In a two-channel 20004-pair offline case the last batch has 16 bytes. With three 12-bit analogue channels a threshold check only after whole six-byte tuples reaches 66, not 64. Do not assume packet alignment in all modes or change the shared digital threshold."
+  },
+  "separate_restart_risk": "After !!! the device waits 1000 ms before $0+ and another 1000 ms before returning to IDLE. The Windows driver's stop drain exits after a quiet 100 ms read and can miss that later trailer. This is a potential immediate-restart problem, not the cause of the initial COM66 setup error (Windows error 22) or the streaming abort. The first setup error cleared sufficiently to start acquisition after device reselection; its underlying cause is unconfirmed.",
+  "predicted_observation_not_measurement": "If half 2 finished before the first send returned, the IRQ should print Int Overflow1 with dma_halves=2 and num_halves=0. The later sending-abort message can already count one sent half. Int Overflow0 instead means both half interrupt masks were pending together: investigate interrupt service latency before changing batch size. A different message or counters refute this particular prediction; keep the actual UART line.",
+  "gate2_uart_observation": {
+    "date": "2026-12-31",
+    "result": "Diagnostic pass: confirmed first-half sender overrun; sustained capture still NO-GO.",
+    "setup": "One approved run with unchanged firmware, receive-only 3.3 V UART on COM19 at 115200 8N1, no PulseView file saved.",
+    "uart_lines": [
+      "STRT_FIX",
+      "Final sizes d 0 a 108544 mask err 0 samples per half 27136 exp 74",
+      "adcdiv 30464 frac 0 adcdivint 120",
+      "Int Overflow1 a 0 b 0 c -885292548 d -885292533 e 49748 halves 2 0 masks 0 1 4",
+      "sending abort! ftm 0 num_halves 1 dma_halves 2 sho cnt 49749 tx_cnt 1"
+    ],
+    "interpretation": "At the overflow interrupt, DMA had completed two halves and the sender had completed zero. The first send returned later, but firmware had already marked the acquisition aborted. The user reported clean visible traces and a return to Run; neither indicates completion. UART identifies the missed deadline, not how much time was spent in encoding, USB writes or host backpressure."
+  },
+  "not_proven": "The single USB abort marker does not encode the interrupt branch or identify whether CPU encoding, USB packetization, host backpressure or scheduling caused the delay. The firmware deliberately waits 1000 ms before sending the marker; 1.51 seconds is not sample duration or a throughput measurement.",
+  "next_discriminating_test": "Do not repeat the same experiment. If 10 seconds matters more than 200 kS/s, consider one separately approved lower-rate 12-bit test. If 200 kS/s is mandatory, measure time spent in the sender and USB FIFO waits before choosing another change. A GO at the original rate requires a saved and validated A0/A1 archive at 200 kS/s per channel, 2000000 samples each, good CRC, nominal ADC grid and the step3 complete-cycle limits, with no abort or byte-count mismatch.",
+  "gate3_candidate": {
+    "path": "build\\pico-12bit-gate3\\pico_sdk_sigrok.uf2",
+    "sha256": "E816448C7B7945B2751E1549F087C08BF2FAFC682EADABFC20E9624F47665837",
+    "scope": "64-byte writer batches only for two 12-bit analogue channels with digital disabled; unchanged payload format, final flush and overrun checks.",
+    "offline_checks": "RP2040 release build, eight analogue round-trip cases and two invalid-configuration cases passed. All 272 UF2 blocks match the compiled binary plus zero padding; baseline capture and firmware hashes unchanged.",
+    "hardware_status": "NO-GO: flashed the approved image once and tested once. After a clean PulseView reopen, the COM19 UART still showed Int Overflow1 at the first buffer reuse. No capture was saved or retried.",
+    "post_flash_protocol": "COM66 returned SRPICO,A032D21,02 and 806x0 for A0 and A1 before reopening PulseView.",
+    "uart_lines": [
+      "STRT_FIX",
+      "Final sizes d 0 a 108544 mask err 0 samples per half 27136 exp 74",
+      "adcdiv 30464 frac 0 adcdivint 120",
+      "Int Overflow1 a 0 b 0 c 714125769 d 714125771 e 49746 halves 2 0 masks 0 1 4",
+      "sending abort! ftm 0 num_halves 1 dma_halves 2 sho cnt 49747 tx_cnt 1"
+    ],
+    "user_observation": "Run returned after about two seconds with no visible warnings. Firmware UART confirmed abort, not completion.",
+    "pico_state": "64-byte candidate remains flashed. Known-good 20-byte baseline UF2 remains archived and was not restored."
+  },
+  "100ksps_followup": {
+    "result": "GO for one saved 20-second dual-channel capture at 100 kS/s per channel; 200 kS/s streaming remains NO-GO.",
+    "setup": "Same Gate 3 firmware; A0/A1 only, 100000 samples/s/channel, 2000000 samples/channel, no trigger, unchanged square-wave stimulus.",
+    "uart_lines": [
+      "SH_SSENT 2000000 2000000",
+      "Cleanup bytecnt 8000000",
+      "Complete: SRate 100000 NSmp 2000000 NHalves 74",
+      "DMsk 0x0 AMsk 0x3",
+      "Half buffers exp 74 DMA 74 Sent 74 sampperhalf 27136"
+    ],
+    "capture_path": "build\\captures\\12bit-dual-100ksps-2m.sr..sr",
+    "capture_sha256": "37972D9178D5C813131E7EEF78278CEA79C84CCE62DAF3784F7976DD6FB4033F",
+    "validation": "ZIP CRC, channel/rate metadata and exactly 2000000 finite samples per channel passed. Each channel passed all 20019 complete square-wave cycles: 1000 to 1010.101 Hz and 49 to 51 percent duty. All samples lie on the nominal 12-bit code grid within 0.221 microvolts. Both channels reached code 4095; this is not calibrated amplitude or effective-resolution evidence."
+  },
+  "step3_capture_sha256": "A864D66FD39B3485C89EE7D39AC82D1DA82B368EDF4BA261E4FFD09C6D32D0DA",
+  "baseline_preserved": "Original and backup step3 capture, archived UF2, staged PulseView executable and libsigrok DLL were rehashed and matched the step3 evidence.",
+  "diagnostic_window": "Read-only analysis of previously collected observations and firmware source; no new hardware acquisition, build, flash or rewiring."
+}

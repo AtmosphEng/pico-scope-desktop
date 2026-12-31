@@ -1,0 +1,87 @@
+{
+  "step": "12bit-step2",
+  "result": "GO: offline UF2 generation and desktop protocol readiness only",
+  "started_at": "2026-12-30T22:08:15+08:00",
+  "validation_completed_at": "2026-12-30T22:33:33+08:00",
+  "preservation_verified_at": "2026-12-30T22:35:55+08:00",
+  "target": {"board": "pico", "platform": "rp2040", "pin_mode": 0},
+  "step1_source_and_elf_bin_hashes": "All nine unchanged",
+  "picotool": {
+    "path": "C:\\Users\\localuser\\.pico-sdk\\picotool\\2.1.0\\bin\\picotool.exe",
+    "version": "2.1.0 (Windows, GNU-16.2.0, Release)",
+    "source_commit": "df21059f7ca6f1babc7f1f3b92122cacffc85951",
+    "local_source_patch": "Added #include <cstdint> to cli.h; otherwise pinned source unchanged",
+    "patched_cli_header_sha256": "68F37D03FE730BD44C26A4425B1CB1801346269AC19DA3D42B98B30B93B448FB",
+    "executable_sha256": "2538543DD637E51F91C213FE0C9D22C525311C14E793E3723193261768A3C961",
+    "usb_support": false,
+    "signing_hashing_support": false,
+    "conversion": "uf2 convert <existing ELF> <UF2> --family rp2040"
+  },
+  "selected_tools": {
+    "cmake": "C:\\msys64\\ucrt64\\bin\\cmake.exe 4.5.2",
+    "ninja": "C:\\msys64\\ucrt64\\bin\\ninja.exe 1.13.2",
+    "sdk": "C:\\Users\\localuser\\.pico-sdk\\sdk\\2.1.0",
+    "firmware_compiler": "ARM GNU 13.3.Rel1, GCC 13.3.1, arm-none-eabi",
+    "native_compiler": "C:\\msys64\\ucrt64\\bin\\x86_64-w64-mingw32-gcc.exe 16.2.0",
+    "make": "C:\\msys64\\usr\\bin\\make.exe 4.4.1",
+    "pkg_config": "3.0.11",
+    "glib": "2.90.3",
+    "driver_build": "Incremental make -j2 only; no make install or shared installation changes"
+  },
+  "uf2_outputs": [
+    {
+      "path": "build\\pico-7bit\\pico_sdk_sigrok.uf2",
+      "size_bytes": 139264,
+      "blocks": 272,
+      "family": "0xE48BFF56",
+      "sha256": "B7DEA23D188742FAC1AF66DBD4E49BE3492224ECABC8DF9C7EA8D2FF969BC4FD"
+    },
+    {
+      "path": "build\\pico-12bit\\pico_sdk_sigrok.uf2",
+      "size_bytes": 139264,
+      "blocks": 272,
+      "family": "0xE48BFF56",
+      "sha256": "1918B9EA3149C4F18BC6C2FD5AA316396D9B3CD0099B7FFD3EC84D64510961FC"
+    }
+  ],
+  "desktop_driver": {
+    "pinned_source_commit": "0bc2487778e660f4d3116729b6f4aee2b1996bb0",
+    "correction": "Reject malformed, non-numeric, non-positive and out-of-int32-range multi-byte analogue metadata; preserve one-byte legacy behavior and existing ACK correction",
+    "source": "build\\sources\\libsigrok\\.libs\\libsigrok-4.dll",
+    "staged": "build\\windows-gui-12bit\\libsigrok-4.dll",
+    "sha256": "EC50738BF65F979C803EC99AFF33EF682894C32D9630B9177FE7E9641BCDAA2F",
+    "pulseview": "build\\windows-gui-12bit\\pulseview.exe",
+    "pulseview_sha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB",
+    "runtime_manifest": "build\\windows-gui-12bit\\runtime-manifest.json",
+    "runtime_manifest_sha256": "4004700A3C9828DA2FBDEE2ABAB69992945D190A69E96623BB257DED09B14453",
+    "legacy_runtime_driver_sha256_unchanged": "856E8443E3B56FE1CCDD39D873F6D06D45DFF80DFFA6623DFD94180BC5521447",
+    "smoke_check": "QT_QPA_PLATFORM=offscreen; PulseView --version --dont-scan; exit 0, rebuilt DLL loaded and raspberrypi-pico driver listed",
+    "smoke_warning": "Offscreen Qt reports missing local font directory; no visible GUI usability certification"
+  },
+  "source_sha256": {
+    "scripts\\apply-libsigrok-fixes.py": "D8662C70048BC71A148D5802A94735DD8CA5219A2B7E4B1C260821074CC3A92C",
+    "scripts\\stage-windows-runtime.ps1": "E887CE55316081853879FA8956120CDB0CA8DE0562087C94885E05E4E7E26653",
+    "tests\\pico-upgrade.tests.py": "D28AEED40AD357F7E81FF47484EEA763DCA551628520136138BDC10DEA401EC2",
+    "build\\sources\\libsigrok\\src\\hardware\\raspberrypi-pico\\protocol.c": "FCB27637E54F8A48CB326C45A69FD57E27B0B0FC0F8F7EF0A92AAA0E2AAE6008"
+  },
+  "host_regressions": {
+    "step2_uf2_metadata_cases_passed": 14,
+    "step1_analogue_configuration_cases_passed": 8,
+    "existing_managed_fix_ack_cases_passed": 6,
+    "existing_runner_cases_passed": 13,
+    "total": 41,
+    "uf2_checks": "Complete blocks, magic, RP2040 family/flags, ordered unique block numbers, addresses, exact BIN payload and zero padding; four corruption cases rejected",
+    "metadata_checks": "Actual firmware and driver ID/scale/configuration code; valid 7/12-bit metadata, two enabled channels at requested 200 kS/s; five wide-format errors rejected and legacy malformed-shape fallback preserved",
+    "payload_accounting_only": {"channels": 2, "samples_per_second_per_channel": 200000, "bytes_per_12bit_sample": 2, "bytes_per_second": 800000}
+  },
+  "remaining_gates": [
+    "No firmware upload, port scan, rewiring or hardware acquisition",
+    "Approval of the actual 12-bit UF2 is required before upload",
+    "Two-channel sustained 200 kS/s per-channel throughput is not measured",
+    "XIAO DAC stimulus implementation/upload and waveform fidelity tests remain pending",
+    "12-bit codes do not establish calibrated 12-bit effective accuracy",
+    "Pico2 remains unbuilt and hardware-unverified",
+    "Visible GUI usability not retested",
+    "7bits tags preserved; no new commits, tags or pushes"
+  ]
+}

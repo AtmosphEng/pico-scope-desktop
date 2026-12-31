@@ -1,4 +1,7 @@
-param([ValidateNotNullOrEmpty()][string]$DestinationPath)
+param(
+    [ValidateNotNullOrEmpty()][string]$DestinationPath,
+    [ValidateNotNullOrEmpty()][string]$LibsigrokDllPath
+)
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
@@ -17,7 +20,15 @@ if ($DestinationPath) {
     }
 }
 
-foreach ($file in @($source, $objdump, $deployQt)) {
+$requiredFiles = @($source, $objdump, $deployQt)
+if ($LibsigrokDllPath) {
+    $LibsigrokDllPath = [System.IO.Path]::GetFullPath($LibsigrokDllPath)
+    if ([System.IO.Path]::GetFileName($LibsigrokDllPath) -ine 'libsigrok-4.dll') {
+        throw 'LibsigrokDllPath must name libsigrok-4.dll.'
+    }
+    $requiredFiles += $LibsigrokDllPath
+}
+foreach ($file in $requiredFiles) {
     if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
         throw "Required existing file missing: $file"
     }
@@ -55,6 +66,9 @@ while ($queue.Count -gt 0) {
         if ($line -notmatch 'DLL Name:\s*(.+)$') { continue }
         $name = $Matches[1].Trim()
         $runtime = Join-Path $toolBin $name
+        if ($LibsigrokDllPath -and $name -ieq 'libsigrok-4.dll') {
+            $runtime = $LibsigrokDllPath
+        }
         if (Test-Path -LiteralPath $runtime -PathType Leaf) {
             $target = Join-Path $destination $name
             if (-not $seen.Contains($target)) {
@@ -80,6 +94,10 @@ $manifest = [ordered]@{
             sha256 = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash
         }
     })
+}
+if ($LibsigrokDllPath) {
+    $manifest.sourceLibsigrokDllPath = $LibsigrokDllPath
+    $manifest.sourceLibsigrokDllSha256 = (Get-FileHash -LiteralPath $LibsigrokDllPath -Algorithm SHA256).Hash
 }
 $manifest | ConvertTo-Json -Depth 5 |
     Set-Content -LiteralPath (Join-Path $destination 'runtime-manifest.json') -Encoding UTF8

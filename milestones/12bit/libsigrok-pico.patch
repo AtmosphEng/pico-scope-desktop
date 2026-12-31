@@ -1,0 +1,49 @@
+diff --git a/src/hardware/raspberrypi-pico/protocol.c b/src/hardware/raspberrypi-pico/protocol.c
+index d3132d8a..9a886a51 100644
+--- a/src/hardware/raspberrypi-pico/protocol.c
++++ b/src/hardware/raspberrypi-pico/protocol.c
+@@ -101,10 +101,16 @@ SR_PRIV int send_serial_w_ack(struct sr_serial_dev_inst *serial, char *str)
+ 
+ 	/* In case we have left over transfer from the device, drain them.
+ 	 * These should not exist in normal operation */
+-	while ((num_read = serial_read_blocking(serial, buf, 2, 10)))
++	while ((num_read = serial_read_blocking(serial, buf, 2, 10)) > 0)
+ 		sr_dbg("swack drops 2 bytes %d %d", buf[0], buf[1]);
+ 
+-	send_serial_str(serial, str);
++	if (num_read < 0) {
++		sr_err("Serial drain failed (%d).", num_read);
++		return SR_ERR;
++	}
++
++	if (send_serial_str(serial, str) != SR_OK)
++		return SR_ERR;
+ 
+ 	/* 1000ms timeout */
+ 	num_read = serial_read_blocking(serial, buf, 1, 1000);
+@@ -842,6 +848,25 @@ SR_PRIV int raspberrypi_pico_get_dev_cfg(const struct sr_dev_inst *sdi)
+ 		tokens = g_strsplit(response, "x", 0);
+ 		num_tokens = g_strv_length(tokens);
+ 
++		/* Preserve one-byte legacy behavior; wider samples must not guess scaling. */
++		if (devc->a_size > 1) {
++			gboolean valid = num_tokens == 2;
++			if (valid) {
++				gchar *scale_end, *offset_end;
++				gint64 scale = g_ascii_strtoll(tokens[0], &scale_end, 10);
++				gint64 offset = g_ascii_strtoll(tokens[1], &offset_end, 10);
++				valid = scale > 0 && scale <= G_MAXINT32 && !*scale_end &&
++					offset >= G_MININT32 && offset <= G_MAXINT32 &&
++					offset_end != tokens[1] && !*offset_end;
++			}
++			if (!valid) {
++				sr_err("Invalid multi-byte analog scale for A%d: %s", i, response);
++				g_strfreev(tokens);
++				g_free(cmd);
++				return SR_ERR;
++			}
++		}
++
+ 		if (num_tokens == 2) {
+ 			devc->a_scale[i] = ((float) atoi(tokens[0])) / 1000000.0;
+ 			devc->a_offset[i] = ((float) atoi(tokens[1])) / 1000000.0;

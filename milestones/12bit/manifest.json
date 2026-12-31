@@ -1,0 +1,95 @@
+{
+  "tag": "12bit",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 138,
+      "sha256": "FA595B9CD7FD8E9436F64F515A0B21A0C2CCB27A55A27061188251BFD82CC817"
+    },
+    {
+      "path": "captures/12bit-dual-100ksps-2m.sr",
+      "bytes": 2225487,
+      "sha256": "37972D9178D5C813131E7EEF78278CEA79C84CCE62DAF3784F7976DD6FB4033F"
+    },
+    {
+      "path": "captures/12bit-dual-10khz-fullscale-triangle.sr",
+      "bytes": 45698,
+      "sha256": "447AD23C4B0628C8BE3420FEE6650F680D91B926B207BE5758341B848746936D"
+    },
+    {
+      "path": "captures/12bit-dual-50hz-triangle.sr",
+      "bytes": 48848,
+      "sha256": "EBAB9DC2972DBBE51CBD3759DEF5BE0530E9B0DE3BE4C863354179F20E6D0C63"
+    },
+    {
+      "path": "captures/12bit-dual-dc-level1.sr",
+      "bytes": 24052,
+      "sha256": "AAA7489E0AD7CDE3144FE9C51929F913915B446847D23D37D6B4AB940A58C9E2"
+    },
+    {
+      "path": "captures/12bit-dual-dc-level2.sr",
+      "bytes": 24924,
+      "sha256": "0FF355044D2482A75FE070B7878D02714A3EFFDF4073A901A5153CB34CF9C304"
+    },
+    {
+      "path": "captures/12bit-dual-dc-level3.sr",
+      "bytes": 25010,
+      "sha256": "2268132EF223AFB78F6B45CBDE7514A1DC10EE0F8AA5F9F1E65C1293D30B4511"
+    },
+    {
+      "path": "captures/12bit-step3-dual-analog.sr",
+      "bytes": 23522,
+      "sha256": "A864D66FD39B3485C89EE7D39AC82D1DA82B368EDF4BA261E4FFD09C6D32D0DA"
+    },
+    {
+      "path": "libsigrok-4.dll",
+      "bytes": 2541931,
+      "sha256": "EC50738BF65F979C803EC99AFF33EF682894C32D9630B9177FE7E9641BCDAA2F"
+    },
+    {
+      "path": "libsigrok-pico.patch",
+      "bytes": 1901,
+      "sha256": "2F3BD594050FD289DEF9FA4A251C440483984EFBBC671F54530F2ADD20F9E080"
+    },
+    {
+      "path": "pulseview.exe",
+      "bytes": 16024737,
+      "sha256": "8BB23CC2DFDF71A0011ED2F6501B4026EB121BA72430F7F9235C259F6D91D1DB"
+    },
+    {
+      "path": "raspberrypi-pico-protocol.c",
+      "bytes": 30877,
+      "sha256": "FCB27637E54F8A48CB326C45A69FD57E27B0B0FC0F8F7EF0A92AAA0E2AAE6008"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2766,
+      "sha256": "7A40F1C12CCD3768AF8E28409523DEA25AC543112371CF5B321CCA08F555A2C8"
+    },
+    {
+      "path": "reports/12bit-step1.json",
+      "bytes": 4171,
+      "sha256": "62D68FFA424AA6D220DFDABFA9A3A2534361655E132D07396156C489FB29AC79"
+    },
+    {
+      "path": "reports/12bit-step2.json",
+      "bytes": 5189,
+      "sha256": "FD22F5902CB25BE6F5BB13B410197C83E5BD8AD9B5E4CCB1AF4261CA6D1E3B62"
+    },
+    {
+      "path": "reports/12bit-step3.json",
+      "bytes": 6587,
+      "sha256": "14E4A71200AF61F8893874006F9D990D11764F391C1576003CD4AABBE5A716AF"
+    },
+    {
+      "path": "reports/12bit-step4.json",
+      "bytes": 9529,
+      "sha256": "AF0F6DA4D25A8D1FA7A31CFCF3D7E565F0A78326F8BE2B54FCD96DCD552949DD"
+    },
+    {
+      "path": "runtime-manifest.json",
+      "bytes": 768453,
+      "sha256": "4004700A3C9828DA2FBDEE2ABAB69992945D190A69E96623BB257DED09B14453"
+    }
+  ]
+}

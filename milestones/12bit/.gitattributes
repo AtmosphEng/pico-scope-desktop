@@ -1,0 +1,4 @@
+# Preserve the byte counts and hashes in the milestone manifest.
+** -text
+*.patch -whitespace
+raspberrypi-pico-protocol.c -whitespace

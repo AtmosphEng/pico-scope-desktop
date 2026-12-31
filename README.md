@@ -3,6 +3,11 @@
 Integration project for a dual-channel Pico oscilloscope and logic analyser
 using sigrok-pico firmware and the C++/Qt PulseView desktop application.
 
+## 12bit checkpoint
+
+The [12bit checkpoint](milestones/12bit/README.md) preserves the verified
+dual-channel Windows bench, its firmware, measurements and known limits.
+
 ## 7bits checkpoint
 
 The [7bits checkpoint](milestones/7bits/README.md) preserves the tested Windows
@@ -11,6 +16,201 @@ repositories. Analogue acquisition remains limited to **7 bits** by the firmware
 accepting that limitation was the assistant's choice, not the user's.
 See [lessons learned](lessons_learned.md). No 12-bit upgrade or dedicated hardware
 trigger is included, and Windows distribution work is deferred.
+
+## Guarded 12-bit upgrade: new step1
+
+The firmware now has one compile-time `SIGROK_ADC_BITS` selection: **7** (legacy
+default) or **12**. `SIGROK_PICO_MODE` retains the upstream digital32 default
+(**2**); explicitly select baseline mode **0** for the three analogue inputs.
+Invalid values fail configuration. The 12-bit path retains ADC FIFO bits,
+uses 16-bit DMA/storage and sends each sample as two marked 7-bit payload bytes,
+least-significant first. The existing libsigrok decoder supports that format.
+Nominal scaling is 806 microvolts/code, not a calibration or 12-bit accuracy claim.
+The immutable `7bits` checkpoint and historical hardware acceptance remain intact.
+
+Step1 is **compile/host-regression validation only**. Both RP2040 baseline
+variants use Pico SDK **2.1.0**, ARM GNU **13.3.Rel1** (GCC 13.3.1),
+the IDE-selected `C:\msys64\ucrt64\bin\cmake.exe` (4.5.2) and Ninja (1.13.2).
+Separate incremental build directories are `build\pico-7bit` and
+`build\pico-12bit`. Configure the firmware source with the verified SDK/toolchain
+paths, `PICO_BOARD=pico`, `PICO_PLATFORM=rp2040`, `SIGROK_PICO_MODE=0` and
+the desired `SIGROK_ADC_BITS`. These compile-only builds use the SDK option
+`PICO_NO_PICOTOOL=1`: ELF/BIN outputs, **no UF2**. A verified pinned picotool
+was not yet verified at the end of step1; step2 below completes offline UF2
+generation without the SDK's unpinned fallback.
+
+After configuring the baseline firmware, run `python tests\pico-analog.tests.py`
+with the verified existing native compiler, IDE-selected CMake and Ninja on PATH.
+It compiles the actual firmware sender and existing libsigrok
+decoder, exercising all ADC codes, two/three-channel ordering, USB-buffer flush
+boundaries and final-buffer clipping in both modes, and rejects invalid build
+selections. Retain `python tests\pico-ack.tests.py` and the process-local
+`RemoteSigned` runner command documented below.
+At step1 closeout, no new firmware had been uploaded and no 12-bit hardware
+capture was accepted. Step3 below records the later finite hardware test.
+The hardware target remains **two analogue channels at 200 kS/s each**; sustained USB
+throughput, lower-frequency triangle/stepped-DC checks and the supplementary
+20 kHz XIAO DAC triangle are still pending. Three channels are supported in
+source, not authorised for a 200 kS/s-per-channel test (500 kS/s aggregate ceiling).
+
+## 12-bit step2: offline images and desktop protocol readiness
+
+Both `build\pico-7bit\pico_sdk_sigrok.uf2` and
+`build\pico-12bit\pico_sdk_sigrok.uf2` are generated and validated for **RP2040**.
+Each has 272 blocks / 139,264 bytes. Validation checks family ID `0xE48BFF56`,
+flash addresses, block numbering, magic values, exact BIN payload and zero
+padding; corrupted/truncated/wrong-board images are rejected.
+Existing ELF/BIN outputs and the `7bits` checkpoint are retained.
+
+The offline converter is pinned **picotool 2.1.0**, source commit
+`df21059f7ca6f1babc7f1f3b92122cacffc85951`, installed at
+`C:\Users\localuser\.pico-sdk\picotool\2.1.0\bin\picotool.exe`.
+Its only local source patch adds `<cstdint>` to `cli.h`, required by the
+selected GCC/G++ 16.2.0. USB access and signing/hashing support are excluded.
+No compiler versions or existing firmware build configurations were changed.
+For repeat offline conversion, with `C:\msys64\ucrt64\bin` on PATH:
+
+```powershell
+& "$env:USERPROFILE\.pico-sdk\picotool\2.1.0\bin\picotool.exe" uf2 convert `
+    .\build\pico-12bit\pico_sdk_sigrok.elf `
+    .\build\pico-12bit\pico_sdk_sigrok.uf2 --family rp2040
+```
+
+The managed libsigrok correction now also **rejects malformed, non-numeric,
+non-positive or out-of-range multi-byte analogue scaling**, rather than
+silently using the seven-bit scale. The legacy one-byte behavior is preserved.
+`python scripts\apply-libsigrok-fixes.py --check` verifies both corrections exactly.
+The Windows driver was incrementally rebuilt with the configured UCRT64 GCC
+16.2.0 / GNU Make 4.4.1, **without `make install`**.
+The existing shared MSYS2 installation and accepted seven-bit runtime remain
+unchanged. PulseView itself does not require a rebuild for this protocol format.
+
+A separate development runtime contains the rebuilt driver:
+`build\windows-gui-12bit\pulseview.exe`. To reproduce staging into a **new or
+empty** destination, use the explicit driver override:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned `
+    -File .\scripts\stage-windows-runtime.ps1 `
+    -DestinationPath .\build\windows-gui-12bit `
+    -LibsigrokDllPath .\build\sources\libsigrok\.libs\libsigrok-4.dll
+```
+
+Run `python tests\pico-upgrade.tests.py` with verified UCRT64 GCC and pkg-config
+on PATH, alongside the step1 suites. The **41 host cases** validate UF2 integrity,
+actual firmware identification/configuration and existing driver metadata
+parsing, including five multi-byte error cases and preserved legacy fallback.
+The isolated PulseView `--version --dont-scan` check passes with its new DLL.
+Offscreen Qt reports missing local font-directory warnings; visible GUI
+usability is not certified by that smoke check.
+
+**During step2, no firmware upload, port scan, rewiring or hardware acquisition occurred.**
+Its 200 kS/s-per-channel result is configuration/payload accounting only
+(800,000 bytes/s for two 12-bit channels), not measured sustained throughput.
+Actual two-channel acquisition, waveform fidelity and XIAO DAC stimulus work
+remain pending. The next upload requires approval of the actual 12-bit UF2.
+See `build\logs\12bit-step2.json` for hashes and verification evidence.
+
+## 12-bit step3: finite dual-channel hardware capture
+
+**GO for one finite capture only.** The approved RP2040 12-bit UF2 was flashed;
+the device returned `SRPICO,A032D21,02` and `806x0` for all three analogue
+scale queries. Commands are newline-terminated, but these replies are not.
+The isolated runtime was launched with `--clean --dont-scan --driver
+raspberrypi-pico:conn=COM66` after identifying Pico and XIAO on separate ports.
+The user reported correcting a wiring error before acquisition.
+
+Using the unchanged XIAO D10 square wave connected to GP26/A0 and GP27/A1
+with common GND, exactly one acquisition ran with **A0/A1 only**, **200 kHz**
+per channel, **20 k samples** per channel and no trigger. A2 and all digital
+channels were disabled. The GUI returned to **Run** and displayed both traces.
+The user saved the existing capture after automation timed out reading the
+native **Save File** dialog; no replacement acquisition was performed.
+
+The saved [capture](build/captures/12bit-step3-dual-analog.sr) passes ZIP CRC,
+exact channel/rate metadata and two 80,000-byte little-endian float32 payloads:
+**20,000 samples per channel, 100 ms**. Each channel contains 99 complete cycles;
+every complete cycle meets the existing **950-1050 Hz / 45-55% duty** checks.
+Measured mean frequencies are approximately **1000.910 Hz (A0)** and
+**1000.859 Hz (A1)**. Both channels retain the nominal **806 microvolts/code**
+grid, including adjacent ADC codes. See the
+[step3 evidence](build/logs/12bit-step3.json) for hashes and measurements.
+
+This is not sustained real-time USB throughput, calibrated timebase/voltage,
+12-bit effective accuracy, bandwidth or full GUI-usability certification.
+Both channels reach ADC code 4095, limiting high-level amplitude conclusions.
+Three-channel hardware acquisition, XIAO DAC stimulus work and Pico2 remain
+untested. No human acceptance was automatically recorded in the historical
+seven-bit ledger; no additional build, flash, acquisition, commit or push was
+performed during the final save/validation resume.
+
+## 12-bit step4: sustained dual-channel capture
+
+**NO-GO for the requested 10 seconds.** The first attempt failed to start on
+COM66. After device reselection, the host received a firmware abort marker
+after 108,544 payload bytes, exactly one DMA half (135.68 ms of sampling).
+No completed step4 archive has been verified. The [step3 capture](build/captures/12bit-step3-dual-analog.sr)
+remains the verified finite result.
+
+The firmware currently makes 5,428 USB writer calls per full DMA half. A
+64-byte analogue batch would need 1,696; TinyUSB can combine writes, so these
+are **not** measured USB packet counts or proof that batching fixes the abort.
+See the [step4 evidence and proposed diagnostic](build/logs/12bit-step4.json).
+
+Gate 2 UART diagnostics confirmed that DMA completed two halves before the
+sender finished the first. The Gate 3 firmware candidate batches 64 bytes only
+for two analogue channels at 12 bits with no digital channels. It keeps the
+end-of-half flush, sample encoding and DMA overrun checks unchanged. In one
+hardware run, the candidate still aborted at the first buffer reuse with
+two DMA halves captured and zero sent at the interrupt. The 10-second target
+remains NO-GO; see the [UART evidence](build/logs/12bit-step4.json).
+
+**GO for one 20-second run at 100 kS/s per channel.** With the same candidate
+firmware, the UART reported all 74 DMA halves sent. The
+[saved capture](build/captures/12bit-dual-100ksps-2m.sr..sr) passed CRC,
+exactly 2,000,000 samples each on A0 and A1, square-wave timing, and nominal
+12-bit code-grid checks. Both channels clipped at code 4095, so this is not
+an amplitude calibration or a claim of 12 effective bits.
+
+**GO for one non-clipping 50 Hz triangle after reopening PulseView.** With
+the XIAO A0/D0 DAC feeding both Pico inputs, the
+[saved capture](build/captures/12bit-dual-50hz-triangle.sr) passed CRC,
+20,000 samples per channel at 100 kS/s, and the nominal 12-bit code grid.
+The nine complete cycles on each channel measured about 50.04 Hz using
+hysteretic crossings to reject recrossings on the DAC steps. Both channels
+measured approximately 0.416-2.693 V as reported by the scope, without
+clipping. The paired channel difference was 5.43 mV RMS, including the
+effect of staggered channel sampling. No independent DC calibration was
+performed. Capture SHA-256:
+`EBAB9DC2972DBBE51CBD3759DEF5BE0530E9B0DE3BE4C863354179F20E6D0C63`.
+
+**Three-point DC characterization (not a calibration).** The XIAO held
+three DC levels while a multimeter measured the loaded node shared by both
+Pico inputs. All three archives passed CRC and contained exactly 20,000
+non-clipped samples per channel at 100 kS/s on the nominal 12-bit code grid.
+
+| Capture | Meter (V) | A0 mean (V) | A1 mean (V) |
+|---|---:|---:|---:|
+| [Level 1](build/captures/12bit-dual-dc-level1.sr) | 0.6182 | 0.627800 | 0.627743 |
+| [Level 2](build/captures/12bit-dual-dc-level2.sr) | 1.5448 | 1.553611 | 1.553384 |
+| [Level 3](build/captures/12bit-dual-dc-level3.sr) | 2.4732 | 2.482775 | 2.482780 |
+
+All six means were 8.58-9.60 mV above the meter, and channel means differed
+by at most 0.23 mV at the same level. Across the six traces the sample
+standard deviation was 1.84-2.07 mV. A three-point fit estimates offsets
+of +9.35 mV (A0) and +9.20 mV (A1); meter uncertainty, other voltage levels,
+and temperature effects were not characterized. No correction was applied.
+
+**10 kHz nominal full-scale triangle.** One short [capture](build/captures/12bit-dual-10khz-fullscale-triangle.sr)
+on the 64-byte Pico firmware passed CRC, exactly 20,000 samples per channel
+at 200 kS/s, and the 12-bit code grid. A0 and A1 each contained 1,000
+complete cycles at about 10.005 kHz. Observed full-record endpoints were
+0.000806-3.300570 V (A0) and 0.002418-3.300570 V (A1); typical cycle spans
+were 3.284 Vpp. ADC code 4095 occurred in 340 and 306 cycles, respectively.
+The upper peak therefore cannot be independently measured from this capture.
+The generator is stepped and the scope samples nominally 20 times per cycle;
+this is not an unclipped bandwidth or calibrated amplitude test. Capture
+SHA-256: `447AD23C4B0628C8BE3420FEE6650F680D91B926B207BE5758341B848746936D`.
 
 ## Targets and scope
 
@@ -90,7 +290,18 @@ sample count and sample rate.
 Disable all other channels. Before analog-only acquisition, clear any retained
 logic trigger using **No trigger**. Rate/count selection must update the
 displayed value, not only a highlighted popup row; keyboard navigation followed
-by Return committed the tested selectors.
+by Return committed the historical tested selectors. For background desktop
+automation, prefer opening the selector, scrolling its list to the required
+visible option, clicking that option and verifying the displayed value. This
+successfully selected **2 M samples** after foreground keyboard delivery failed.
+Do not repeat long keyboard batches or bypass focus checks.
+
+Discover owned popups through the grouped app inventory and bind the popup
+itself before inspecting its controls. A main-window observation can omit an
+open popup. Native **Save File** accessibility reads have timed out even with
+minimal tree depth; manual saving of the existing capture was required in
+12-bit step3. These are tested workflow mitigations, not a repair of the
+computer-use engine.
 
 For digital capture, select **Trigger on falling edge** on D2. Use the
 **Pre-trigger capture ratio** spin control until it displays **0%**, close
